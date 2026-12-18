@@ -1,8 +1,7 @@
 # Jetson results: format, protocol and report
 
-How a measurement on the Jetson Nano becomes a number in the thesis. Board rules (what the
-Nano can and cannot do) are in the edge `AGENTS.md`; access is in
-`agentic/Skills/gpu-accessing/SKILL.md`.
+How a measurement on the Jetson Nano becomes a number in the thesis. The Nano is reached as
+`ssh jetson` (an entry in `~/.ssh/config`).
 
 ```
 aulus:  export_onnx.py ──▶ artifacts/<RUN>/         (model.onnx, meta.json, test data, references)

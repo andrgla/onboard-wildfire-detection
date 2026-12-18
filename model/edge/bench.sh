@@ -4,7 +4,7 @@
 #     RUN=cloudscout_best_d2_s0 TAG=r2 ./bench.sh
 #     PRECISIONS=fp16 POWER_SECONDS=0 ./bench.sh  # rask sjekk uten effektmåling
 #     RUN=hotmap TAG=arch2 ./bench.sh             # hot-pixel-testen på CPU-en (artifacts/hotmap fra export_hotmap.py)
-# Forutsetter `ssh jetson` (se agentic/Skills/gpu-accessing) og at artifacts/$RUN/ finnes lokalt
+# Forutsetter `ssh jetson` (en oppføring i ~/.ssh/config) og at artifacts/$RUN/ finnes lokalt
 # (fra export_onnx.py på aulus). Bygger motoren på kortet hvis den mangler. Setter IKKE effektmodus eller
 # klokker; det gjøres bevisst per kampanje (se RESULTS.md), så tallene i én kampanje er sammenlignbare.
 set -euo pipefail
