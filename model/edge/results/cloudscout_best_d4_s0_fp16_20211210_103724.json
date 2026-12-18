@@ -1,0 +1,78 @@
+{
+ "run": "cloudscout_best_d4_s0",
+ "precision": "fp16",
+ "batch": 1,
+ "input": [
+  1,
+  13,
+  128,
+  128
+ ],
+ "n_patches": 504,
+ "warmup": 50,
+ "onnx_sha256": "6d9f9c992f6962e8fff96f19110472a3257ebb445d6e5fe752ba100fbdb068eb",
+ "engine_load_s": 5.257680101999995,
+ "latency_ms": {
+  "io": {
+   "p50": 0.4359114999488156,
+   "p95": 0.5076481998685267,
+   "p99": 1.3799952699400815,
+   "max": 2.2736979999535833,
+   "mean": 0.47464212500399877,
+   "n": 504
+  },
+  "preprocess": {
+   "p50": 3.5635680000041248,
+   "p95": 4.408494350002456,
+   "p99": 6.498242430038762,
+   "max": 11.456353999847124,
+   "mean": 3.6803271507897044,
+   "n": 504
+  },
+  "infer": {
+   "p50": 7.578958999943097,
+   "p95": 8.588997549918531,
+   "p99": 9.863537250084843,
+   "max": 10.289323000051809,
+   "mean": 7.857515920637157,
+   "n": 504
+  },
+  "score": {
+   "p50": 0.016563000144742546,
+   "p95": 0.019422500122345785,
+   "p99": 0.07831783005258323,
+   "max": 0.19182300002285047,
+   "mean": 0.018585285713939696,
+   "n": 504
+  },
+  "end_to_end": {
+   "p50": 11.593906000030074,
+   "p95": 12.851851950040327,
+   "p99": 17.331739300041114,
+   "max": 21.96984300007898,
+   "mean": 12.0310704821448,
+   "n": 504
+  }
+ },
+ "numerics_vs_torch_fp32": {
+  "prob_max_abs": 0.0051226019859313965,
+  "patch_score_max_abs": 0.00021713972091674805,
+  "n": 32
+ },
+ "accuracy": {
+  "patch_auroc": 0.7241000877963125,
+  "patch_auroc_host": 0.7241488635255098,
+  "downlinked": 65,
+  "of": 504,
+  "thr_patch": 0.8375959992408752
+ },
+ "env": {
+  "l4t": "# R32 (release), REVISION: 7.1, GCID: 29818004, BOARD: t210ref, EABI: aarch64, DATE: Sat Feb 19 17:05:08 UTC 2022",
+  "tensorrt": "8.2.1.8",
+  "nvpmodel": "NVPM WARN: fan mode is not set!\nNV Power Mode: MAXN\n0\nNVPM ERROR: Error opening /sys/kernel/nvpmodel_emc_cap/emc_iso_cap: 13\nNVPM ERROR: failed to read PARAM EMC: ARG MAX_FREQ: PATH /sys/kernel/nvpmodel_emc_cap/emc_iso_cap",
+  "jetson_clocks": "sudo: a password is required",
+  "swap_used": "0",
+  "gpu_temp": "49500 40500 40000 39000 50000 41250",
+  "time": "2021-12-10T10:37:24"
+ }
+}

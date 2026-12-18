@@ -1,0 +1,136 @@
+train: (1458, 12, 512, 512) torch.float16, brannpiksler 2.50%, 4 s
+val: (504, 12, 512, 512) torch.float16, brannpiksler 3.55%, 1 s
+128 px-fasit vs nedskalert 512 px-fasit: 100.0000% like piksler
+modell mobilenet_unet d3 w0.25, 512 px, 108849 parametre
+  seed 0 epoke 1: tap 1.2305  val celle-AP 0.2790  28 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 2: tap 1.0495  val celle-AP 0.1431  29 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 3: tap 0.9431  val celle-AP 0.1160  22 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 4: tap 0.8875  val celle-AP 0.3731  22 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 5: tap 0.8985  val celle-AP 0.2690  22 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 6: tap 0.8897  val celle-AP 0.1112  22 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 7: tap 0.8262  val celle-AP 0.2885  23 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 8: tap 0.8653  val celle-AP 0.0912  29 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 9: tap 0.8326  val celle-AP 0.1729  27 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 10: tap 0.8124  val celle-AP 0.2219  22 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 11: tap 0.8521  val celle-AP 0.2613  22 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 12: tap 0.8106  val celle-AP 0.3876  22 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 13: tap 0.8227  val celle-AP 0.1240  21 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 14: tap 0.7913  val celle-AP 0.0889  22 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 15: tap 0.7969  val celle-AP 0.1978  29 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 16: tap 0.8106  val celle-AP 0.1102  28 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 17: tap 0.7846  val celle-AP 0.2918  22 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 18: tap 0.7871  val celle-AP 0.0616  22 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 19: tap 0.7499  val celle-AP 0.1293  22 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 20: tap 0.7707  val celle-AP 0.3003  22 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 21: tap 0.7716  val celle-AP 0.1042  23 s  maks GPU-minne 7.0 GB
+  seed 0 epoke 22: tap 0.7811  val celle-AP 0.2584  29 s  maks GPU-minne 7.0 GB
+seed 0: val_f1 0.4673  val_f1_r1 0.7295  val_ap 0.3876  thr 0.8500  epochs 22  8.8 min
+  seed 1 epoke 1: tap 1.2315  val celle-AP 0.3037  25 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 2: tap 1.0626  val celle-AP 0.3676  22 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 3: tap 1.0104  val celle-AP 0.3733  22 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 4: tap 0.9514  val celle-AP 0.1788  21 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 5: tap 0.9270  val celle-AP 0.3664  22 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 6: tap 0.8848  val celle-AP 0.3796  24 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 7: tap 0.8590  val celle-AP 0.2804  29 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 8: tap 0.9131  val celle-AP 0.1670  25 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 9: tap 0.8543  val celle-AP 0.3293  22 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 10: tap 0.8206  val celle-AP 0.3290  21 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 11: tap 0.8595  val celle-AP 0.3476  21 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 12: tap 0.8121  val celle-AP 0.3908  21 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 13: tap 0.8463  val celle-AP 0.3368  22 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 14: tap 0.7873  val celle-AP 0.2707  28 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 15: tap 0.7765  val celle-AP 0.3198  28 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 16: tap 0.8163  val celle-AP 0.2263  22 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 17: tap 0.7718  val celle-AP 0.3564  21 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 18: tap 0.7954  val celle-AP 0.3096  21 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 19: tap 0.7671  val celle-AP 0.3318  21 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 20: tap 0.7659  val celle-AP 0.2655  21 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 21: tap 0.7719  val celle-AP 0.3375  26 s  maks GPU-minne 7.0 GB
+  seed 1 epoke 22: tap 0.7912  val celle-AP 0.2831  29 s  maks GPU-minne 7.0 GB
+seed 1: val_f1 0.4429  val_f1_r1 0.7295  val_ap 0.3908  thr 0.8768  epochs 22  8.6 min
+  seed 2 epoke 1: tap 1.2468  val celle-AP 0.0892  22 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 2: tap 1.1741  val celle-AP 0.0997  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 3: tap 1.1297  val celle-AP 0.0950  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 4: tap 1.1496  val celle-AP 0.1110  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 5: tap 1.1104  val celle-AP 0.1051  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 6: tap 1.0842  val celle-AP 0.0925  25 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 7: tap 1.1009  val celle-AP 0.1041  29 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 8: tap 1.0904  val celle-AP 0.1073  24 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 9: tap 1.0315  val celle-AP 0.0956  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 10: tap 0.9461  val celle-AP 0.2177  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 11: tap 0.9170  val celle-AP 0.2531  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 12: tap 0.8847  val celle-AP 0.1164  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 13: tap 0.8633  val celle-AP 0.1651  26 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 14: tap 0.8605  val celle-AP 0.2482  29 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 15: tap 0.8072  val celle-AP 0.2525  24 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 16: tap 0.8002  val celle-AP 0.1970  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 17: tap 0.8152  val celle-AP 0.2037  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 18: tap 0.8524  val celle-AP 0.2613  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 19: tap 0.8054  val celle-AP 0.1517  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 20: tap 0.8026  val celle-AP 0.1423  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 21: tap 0.7440  val celle-AP 0.1813  29 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 22: tap 0.7273  val celle-AP 0.1566  28 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 23: tap 0.7928  val celle-AP 0.2537  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 24: tap 0.7779  val celle-AP 0.1516  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 25: tap 0.7417  val celle-AP 0.2193  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 26: tap 0.7647  val celle-AP 0.1231  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 27: tap 0.7562  val celle-AP 0.3193  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 28: tap 0.7517  val celle-AP 0.1677  28 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 29: tap 0.7362  val celle-AP 0.1827  28 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 30: tap 0.7636  val celle-AP 0.1504  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 31: tap 0.7101  val celle-AP 0.1129  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 32: tap 0.7246  val celle-AP 0.1859  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 33: tap 0.7142  val celle-AP 0.2446  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 34: tap 0.7029  val celle-AP 0.1318  21 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 35: tap 0.7199  val celle-AP 0.1419  26 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 36: tap 0.7034  val celle-AP 0.2727  29 s  maks GPU-minne 7.0 GB
+  seed 2 epoke 37: tap 0.7053  val celle-AP 0.0955  23 s  maks GPU-minne 7.0 GB
+seed 2: val_f1 0.4406  val_f1_r1 0.7033  val_ap 0.3193  thr 0.9274  epochs 37  14.3 min
+  seed 3 epoke 1: tap 1.3557  val celle-AP 0.0507  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 2: tap 1.2444  val celle-AP 0.1018  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 3: tap 1.1849  val celle-AP 0.1136  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 4: tap 1.1447  val celle-AP 0.0998  22 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 5: tap 1.1340  val celle-AP 0.0783  29 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 6: tap 1.1275  val celle-AP 0.1093  27 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 7: tap 1.1159  val celle-AP 0.1173  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 8: tap 1.0769  val celle-AP 0.1145  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 9: tap 1.0838  val celle-AP 0.1195  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 10: tap 1.0593  val celle-AP 0.1203  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 11: tap 1.0342  val celle-AP 0.1196  24 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 12: tap 1.0323  val celle-AP 0.1332  29 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 13: tap 0.9682  val celle-AP 0.0631  25 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 14: tap 0.8855  val celle-AP 0.0539  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 15: tap 0.9160  val celle-AP 0.1205  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 16: tap 0.8802  val celle-AP 0.1473  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 17: tap 0.8509  val celle-AP 0.0981  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 18: tap 0.8346  val celle-AP 0.0852  22 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 19: tap 0.8164  val celle-AP 0.0706  29 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 20: tap 0.8070  val celle-AP 0.1133  27 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 21: tap 0.8153  val celle-AP 0.1261  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 22: tap 0.7954  val celle-AP 0.1722  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 23: tap 0.8090  val celle-AP 0.1046  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 24: tap 0.7631  val celle-AP 0.2191  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 25: tap 0.7563  val celle-AP 0.3066  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 26: tap 0.7560  val celle-AP 0.1437  28 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 27: tap 0.7666  val celle-AP 0.1200  29 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 28: tap 0.7964  val celle-AP 0.2336  22 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 29: tap 0.7677  val celle-AP 0.2679  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 30: tap 0.7731  val celle-AP 0.2579  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 31: tap 0.7417  val celle-AP 0.2782  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 32: tap 0.7408  val celle-AP 0.1415  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 33: tap 0.7214  val celle-AP 0.1901  23 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 34: tap 0.7678  val celle-AP 0.3159  29 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 35: tap 0.7000  val celle-AP 0.1662  27 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 36: tap 0.7243  val celle-AP 0.3192  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 37: tap 0.7081  val celle-AP 0.1755  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 38: tap 0.7217  val celle-AP 0.1897  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 39: tap 0.7553  val celle-AP 0.3702  21 s  maks GPU-minne 7.0 GB
+  seed 3 epoke 40: tap 0.7205  val celle-AP 0.2881  21 s  maks GPU-minne 7.0 GB
+seed 3: val_f1 0.4407  val_f1_r1 0.7054  val_ap 0.3702  thr 0.8968  epochs 40  15.3 min
+---
+val_f1: 0.447897
+val_f1_r1: 0.716932
+val_ap: 0.366977
+val_f1_seeds: 0.4673 0.4429 0.4406 0.4407
+val_f1_se: 0.0065
+total_seconds: 2835.3

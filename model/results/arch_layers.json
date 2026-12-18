@@ -1,0 +1,1028 @@
+[
+ {
+  "name": "FCN (shallow)",
+  "arch": "fcn_shallow",
+  "depth": 3,
+  "params": 4225,
+  "macs": 68681728,
+  "rows": [
+   {
+    "layer": "Conv + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 13,
+    "out": "128 × 128 × 16",
+    "module": "net.0",
+    "n": 1
+   },
+   {
+    "layer": "Conv + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 16,
+    "out": "128 × 128 × 16",
+    "module": "net.2",
+    "n": 1
+   },
+   {
+    "layer": "Conv (output logit)",
+    "kernel": "1×1",
+    "stride": 1,
+    "in": 16,
+    "out": "128 × 128 × 1",
+    "module": "net.4",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "name": "CloudScout d4",
+  "arch": "cloudscout",
+  "depth": 4,
+  "params": 261505,
+  "macs": 263979008,
+  "rows": [
+   {
+    "layer": "Conv + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 13,
+    "out": "128 × 128 × 16",
+    "module": "enc.0",
+    "n": 1
+   },
+   {
+    "layer": "Max pool",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 16,
+    "out": "64 × 64 × 16",
+    "module": "pool",
+    "n": 1
+   },
+   {
+    "layer": "Conv + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 16,
+    "out": "64 × 64 × 32",
+    "module": "enc.1",
+    "n": 1
+   },
+   {
+    "layer": "Max pool",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 32,
+    "out": "32 × 32 × 32",
+    "module": "pool",
+    "n": 1
+   },
+   {
+    "layer": "Conv + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 32,
+    "out": "32 × 32 × 64",
+    "module": "enc.2",
+    "n": 1
+   },
+   {
+    "layer": "Max pool",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 64,
+    "out": "16 × 16 × 64",
+    "module": "pool",
+    "n": 1
+   },
+   {
+    "layer": "Conv + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 64,
+    "out": "16 × 16 × 64",
+    "module": "enc.3",
+    "n": 1
+   },
+   {
+    "layer": "Max pool",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 64,
+    "out": "8 × 8 × 64",
+    "module": "pool",
+    "n": 1
+   },
+   {
+    "layer": "Conv + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 64,
+    "out": "8 × 8 × 64",
+    "module": "bottom",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv + ReLU (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 64,
+    "out": "16 × 16 × 64",
+    "module": "up.3",
+    "n": 1
+   },
+   {
+    "layer": "Conv + ReLU (+ skip)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 128,
+    "out": "16 × 16 × 64",
+    "module": "dec.3",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv + ReLU (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 64,
+    "out": "32 × 32 × 64",
+    "module": "up.2",
+    "n": 1
+   },
+   {
+    "layer": "Conv + ReLU (+ skip)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 128,
+    "out": "32 × 32 × 32",
+    "module": "dec.2",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv + ReLU (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 32,
+    "out": "64 × 64 × 32",
+    "module": "up.1",
+    "n": 1
+   },
+   {
+    "layer": "Conv + ReLU (+ skip)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 64,
+    "out": "64 × 64 × 16",
+    "module": "dec.1",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv + ReLU (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 16,
+    "out": "128 × 128 × 16",
+    "module": "up.0",
+    "n": 1
+   },
+   {
+    "layer": "Conv + ReLU (+ skip)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 32,
+    "out": "128 × 128 × 16",
+    "module": "dec.0",
+    "n": 1
+   },
+   {
+    "layer": "Conv (output logit)",
+    "kernel": "1×1",
+    "stride": 1,
+    "in": 16,
+    "out": "128 × 128 × 1",
+    "module": "out",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "name": "Dilated FCN",
+  "arch": "dilated_fcn",
+  "depth": 3,
+  "params": 71313,
+  "macs": 397934592,
+  "rows": [
+   {
+    "layer": "Conv + BN + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 13,
+    "out": "128 × 128 × 16",
+    "module": "stem",
+    "n": 1
+   },
+   {
+    "layer": "Conv + BN + ReLU",
+    "kernel": "3×3",
+    "stride": 2,
+    "in": 16,
+    "out": "64 × 64 × 32",
+    "module": "down",
+    "n": 1
+   },
+   {
+    "layer": "Conv + BN + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 32,
+    "out": "64 × 64 × 32",
+    "module": "context.0",
+    "n": 1
+   },
+   {
+    "layer": "Conv, dilation 2 + BN + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 32,
+    "out": "64 × 64 × 32",
+    "module": "context.1",
+    "n": 1
+   },
+   {
+    "layer": "Conv, dilation 4 + BN + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 32,
+    "out": "64 × 64 × 32",
+    "module": "context.2",
+    "n": 1
+   },
+   {
+    "layer": "Conv, dilation 8 + BN + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 32,
+    "out": "64 × 64 × 32",
+    "module": "context.3",
+    "n": 1
+   },
+   {
+    "layer": "Conv, dilation 16 + BN + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 32,
+    "out": "64 × 64 × 32",
+    "module": "context.4",
+    "n": 1
+   },
+   {
+    "layer": "Conv + BN + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 32,
+    "out": "64 × 64 × 32",
+    "module": "context.5",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 32,
+    "out": "128 × 128 × 16",
+    "module": "up.up",
+    "n": 1
+   },
+   {
+    "layer": "2 × (conv + BN + ReLU) (+ skip)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 32,
+    "out": "128 × 128 × 16",
+    "module": "up.conv",
+    "n": 1
+   },
+   {
+    "layer": "Conv (output logit)",
+    "kernel": "1×1",
+    "stride": 1,
+    "in": 16,
+    "out": "128 × 128 × 1",
+    "module": "out",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "name": "MobileNet-U-Net",
+  "arch": "mobilenet_unet",
+  "depth": 3,
+  "params": 1438441,
+  "macs": 422141952,
+  "rows": [
+   {
+    "layer": "Conv + BN + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 13,
+    "out": "128 × 128 × 32",
+    "module": "stem",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 1)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 1,
+    "in": 32,
+    "out": "128 × 128 × 16",
+    "module": "stages.0.0",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 6)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 2,
+    "in": 16,
+    "out": "64 × 64 × 24",
+    "module": "stages.1.0",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 6, residual)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 1,
+    "in": 24,
+    "out": "64 × 64 × 24",
+    "module": "stages.1.1",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 6)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 2,
+    "in": 24,
+    "out": "32 × 32 × 32",
+    "module": "stages.2.0",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 6, residual)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 1,
+    "in": 32,
+    "out": "32 × 32 × 32",
+    "module": "stages.2.1",
+    "n": 2
+   },
+   {
+    "layer": "Inverted residual (t = 6)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 2,
+    "in": 32,
+    "out": "16 × 16 × 64",
+    "module": "stages.3.0",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 6, residual)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 1,
+    "in": 64,
+    "out": "16 × 16 × 64",
+    "module": "stages.3.1",
+    "n": 3
+   },
+   {
+    "layer": "Inverted residual (t = 6)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 1,
+    "in": 64,
+    "out": "16 × 16 × 96",
+    "module": "stages.4.0",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 6, residual)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 1,
+    "in": 96,
+    "out": "16 × 16 × 96",
+    "module": "stages.4.1",
+    "n": 2
+   },
+   {
+    "layer": "Inverted residual (t = 6)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 2,
+    "in": 96,
+    "out": "8 × 8 × 160",
+    "module": "stages.5.0",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 6, residual)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 1,
+    "in": 160,
+    "out": "8 × 8 × 160",
+    "module": "stages.5.1",
+    "n": 2
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 160,
+    "out": "16 × 16 × 80",
+    "module": "ups.0.up",
+    "n": 1
+   },
+   {
+    "layer": "Separable conv (+ skip)",
+    "kernel": "3×3 dw, 1×1",
+    "stride": 1,
+    "in": 176,
+    "out": "16 × 16 × 96",
+    "module": "ups.0.conv",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 96,
+    "out": "32 × 32 × 48",
+    "module": "ups.1.up",
+    "n": 1
+   },
+   {
+    "layer": "Separable conv (+ skip)",
+    "kernel": "3×3 dw, 1×1",
+    "stride": 1,
+    "in": 80,
+    "out": "32 × 32 × 32",
+    "module": "ups.1.conv",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 32,
+    "out": "64 × 64 × 16",
+    "module": "ups.2.up",
+    "n": 1
+   },
+   {
+    "layer": "Separable conv (+ skip)",
+    "kernel": "3×3 dw, 1×1",
+    "stride": 1,
+    "in": 40,
+    "out": "64 × 64 × 24",
+    "module": "ups.2.conv",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 24,
+    "out": "128 × 128 × 12",
+    "module": "ups.3.up",
+    "n": 1
+   },
+   {
+    "layer": "Separable conv (+ skip)",
+    "kernel": "3×3 dw, 1×1",
+    "stride": 1,
+    "in": 28,
+    "out": "128 × 128 × 16",
+    "module": "ups.3.conv",
+    "n": 1
+   },
+   {
+    "layer": "Conv (output logit)",
+    "kernel": "1×1",
+    "stride": 1,
+    "in": 16,
+    "out": "128 × 128 × 1",
+    "module": "out",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "name": "MobileNet-ASPP",
+  "arch": "mobilenet_aspp",
+  "depth": 3,
+  "params": 868745,
+  "macs": 428818432,
+  "rows": [
+   {
+    "layer": "Conv + BN + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 13,
+    "out": "128 × 128 × 32",
+    "module": "stem",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 1)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 1,
+    "in": 32,
+    "out": "128 × 128 × 16",
+    "module": "stages.0.0",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 6)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 2,
+    "in": 16,
+    "out": "64 × 64 × 24",
+    "module": "stages.1.0",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 6, residual)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 1,
+    "in": 24,
+    "out": "64 × 64 × 24",
+    "module": "stages.1.1",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 6)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 2,
+    "in": 24,
+    "out": "32 × 32 × 32",
+    "module": "stages.2.0",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 6, residual)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 1,
+    "in": 32,
+    "out": "32 × 32 × 32",
+    "module": "stages.2.1",
+    "n": 2
+   },
+   {
+    "layer": "Inverted residual (t = 6)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 2,
+    "in": 32,
+    "out": "16 × 16 × 64",
+    "module": "stages.3.0",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 6, residual)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 1,
+    "in": 64,
+    "out": "16 × 16 × 64",
+    "module": "stages.3.1",
+    "n": 3
+   },
+   {
+    "layer": "Inverted residual (t = 6)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 1,
+    "in": 64,
+    "out": "16 × 16 × 96",
+    "module": "stages.4.0",
+    "n": 1
+   },
+   {
+    "layer": "Inverted residual (t = 6, residual)",
+    "kernel": "1×1, 3×3 dw, 1×1",
+    "stride": 1,
+    "in": 96,
+    "out": "16 × 16 × 96",
+    "module": "stages.4.1",
+    "n": 2
+   },
+   {
+    "layer": "ASPP: 1×1 + 3×3 dilated 2, 4, 6",
+    "kernel": "1×1, 3×3",
+    "stride": 1,
+    "in": 96,
+    "out": "16 × 16 × 96",
+    "module": "aspp",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 96,
+    "out": "32 × 32 × 48",
+    "module": "ups.0.up",
+    "n": 1
+   },
+   {
+    "layer": "Separable conv (+ skip)",
+    "kernel": "3×3 dw, 1×1",
+    "stride": 1,
+    "in": 80,
+    "out": "32 × 32 × 32",
+    "module": "ups.0.conv",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 32,
+    "out": "64 × 64 × 16",
+    "module": "ups.1.up",
+    "n": 1
+   },
+   {
+    "layer": "Separable conv (+ skip)",
+    "kernel": "3×3 dw, 1×1",
+    "stride": 1,
+    "in": 40,
+    "out": "64 × 64 × 24",
+    "module": "ups.1.conv",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 24,
+    "out": "128 × 128 × 12",
+    "module": "ups.2.up",
+    "n": 1
+   },
+   {
+    "layer": "Separable conv (+ skip)",
+    "kernel": "3×3 dw, 1×1",
+    "stride": 1,
+    "in": 28,
+    "out": "128 × 128 × 16",
+    "module": "ups.2.conv",
+    "n": 1
+   },
+   {
+    "layer": "Conv (output logit)",
+    "kernel": "1×1",
+    "stride": 1,
+    "in": 16,
+    "out": "128 × 128 × 1",
+    "module": "out",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "name": "U-Net",
+  "arch": "unet",
+  "depth": 3,
+  "params": 18851393,
+  "macs": 11129585664,
+  "rows": [
+   {
+    "layer": "2 × (conv + BN + ReLU)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 13,
+    "out": "128 × 128 × 64",
+    "module": "enc.0",
+    "n": 1
+   },
+   {
+    "layer": "Max pool",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 64,
+    "out": "64 × 64 × 64",
+    "module": "pool",
+    "n": 1
+   },
+   {
+    "layer": "2 × (conv + BN + ReLU)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 64,
+    "out": "64 × 64 × 128",
+    "module": "enc.1",
+    "n": 1
+   },
+   {
+    "layer": "Max pool",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 128,
+    "out": "32 × 32 × 128",
+    "module": "pool",
+    "n": 1
+   },
+   {
+    "layer": "2 × (conv + BN + ReLU)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 128,
+    "out": "32 × 32 × 256",
+    "module": "enc.2",
+    "n": 1
+   },
+   {
+    "layer": "Max pool",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 256,
+    "out": "16 × 16 × 256",
+    "module": "pool",
+    "n": 1
+   },
+   {
+    "layer": "2 × (conv + BN + ReLU)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 256,
+    "out": "16 × 16 × 512",
+    "module": "enc.3",
+    "n": 1
+   },
+   {
+    "layer": "Max pool",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 512,
+    "out": "8 × 8 × 512",
+    "module": "pool",
+    "n": 1
+   },
+   {
+    "layer": "2 × (conv + BN + ReLU)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 512,
+    "out": "8 × 8 × 512",
+    "module": "bottom",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 512,
+    "out": "16 × 16 × 256",
+    "module": "ups.0.up",
+    "n": 1
+   },
+   {
+    "layer": "2 × (conv + BN + ReLU) (+ skip)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 768,
+    "out": "16 × 16 × 512",
+    "module": "ups.0.conv",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 512,
+    "out": "32 × 32 × 256",
+    "module": "ups.1.up",
+    "n": 1
+   },
+   {
+    "layer": "2 × (conv + BN + ReLU) (+ skip)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 512,
+    "out": "32 × 32 × 256",
+    "module": "ups.1.conv",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 256,
+    "out": "64 × 64 × 128",
+    "module": "ups.2.up",
+    "n": 1
+   },
+   {
+    "layer": "2 × (conv + BN + ReLU) (+ skip)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 256,
+    "out": "64 × 64 × 128",
+    "module": "ups.2.conv",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 128,
+    "out": "128 × 128 × 64",
+    "module": "ups.3.up",
+    "n": 1
+   },
+   {
+    "layer": "2 × (conv + BN + ReLU) (+ skip)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 128,
+    "out": "128 × 128 × 64",
+    "module": "ups.3.conv",
+    "n": 1
+   },
+   {
+    "layer": "Conv (output logit)",
+    "kernel": "1×1",
+    "stride": 1,
+    "in": 64,
+    "out": "128 × 128 × 1",
+    "module": "out",
+    "n": 1
+   }
+  ]
+ },
+ {
+  "name": "ResNet-U-Net",
+  "arch": "resnet_unet",
+  "depth": 3,
+  "params": 14232641,
+  "macs": 4434952192,
+  "rows": [
+   {
+    "layer": "Conv + BN + ReLU",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 13,
+    "out": "128 × 128 × 64",
+    "module": "stem",
+    "n": 1
+   },
+   {
+    "layer": "Max pool",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 64,
+    "out": "64 × 64 × 64",
+    "module": "pool",
+    "n": 1
+   },
+   {
+    "layer": "Residual block (2 × conv + BN)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 64,
+    "out": "64 × 64 × 64",
+    "module": "layers.0.0",
+    "n": 2
+   },
+   {
+    "layer": "Residual block (2 × conv + BN)",
+    "kernel": "3×3",
+    "stride": 2,
+    "in": 64,
+    "out": "32 × 32 × 128",
+    "module": "layers.1.0",
+    "n": 1
+   },
+   {
+    "layer": "Residual block (2 × conv + BN)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 128,
+    "out": "32 × 32 × 128",
+    "module": "layers.1.1",
+    "n": 1
+   },
+   {
+    "layer": "Residual block (2 × conv + BN)",
+    "kernel": "3×3",
+    "stride": 2,
+    "in": 128,
+    "out": "16 × 16 × 256",
+    "module": "layers.2.0",
+    "n": 1
+   },
+   {
+    "layer": "Residual block (2 × conv + BN)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 256,
+    "out": "16 × 16 × 256",
+    "module": "layers.2.1",
+    "n": 1
+   },
+   {
+    "layer": "Residual block (2 × conv + BN)",
+    "kernel": "3×3",
+    "stride": 2,
+    "in": 256,
+    "out": "8 × 8 × 512",
+    "module": "layers.3.0",
+    "n": 1
+   },
+   {
+    "layer": "Residual block (2 × conv + BN)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 512,
+    "out": "8 × 8 × 512",
+    "module": "layers.3.1",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 512,
+    "out": "16 × 16 × 256",
+    "module": "ups.0.up",
+    "n": 1
+   },
+   {
+    "layer": "2 × (conv + BN + ReLU) (+ skip)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 512,
+    "out": "16 × 16 × 256",
+    "module": "ups.0.conv",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 256,
+    "out": "32 × 32 × 128",
+    "module": "ups.1.up",
+    "n": 1
+   },
+   {
+    "layer": "2 × (conv + BN + ReLU) (+ skip)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 256,
+    "out": "32 × 32 × 128",
+    "module": "ups.1.conv",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 128,
+    "out": "64 × 64 × 64",
+    "module": "ups.2.up",
+    "n": 1
+   },
+   {
+    "layer": "2 × (conv + BN + ReLU) (+ skip)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 128,
+    "out": "64 × 64 × 64",
+    "module": "ups.2.conv",
+    "n": 1
+   },
+   {
+    "layer": "Transposed conv (up)",
+    "kernel": "2×2",
+    "stride": 2,
+    "in": 64,
+    "out": "128 × 128 × 32",
+    "module": "ups.3.up",
+    "n": 1
+   },
+   {
+    "layer": "2 × (conv + BN + ReLU) (+ skip)",
+    "kernel": "3×3",
+    "stride": 1,
+    "in": 96,
+    "out": "128 × 128 × 32",
+    "module": "ups.3.conv",
+    "n": 1
+   },
+   {
+    "layer": "Conv (output logit)",
+    "kernel": "1×1",
+    "stride": 1,
+    "in": 32,
+    "out": "128 × 128 × 1",
+    "module": "out",
+    "n": 1
+   }
+  ]
+ }
+]

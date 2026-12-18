@@ -1,0 +1,52 @@
+{
+ "name": "cloudscout_wass_cloudscout_d4_s1",
+ "config": {
+  "LOSS": "pixel_wass",
+  "POS_WEIGHT": "full",
+  "pos_weight": 38.75719451904297,
+  "AUG": 1,
+  "LR": 1.0,
+  "SEED": 1,
+  "PATIENCE": 10,
+  "DEPTH": 4,
+  "ARCH": "cloudscout",
+  "WIDTH": 1.0,
+  "params": 261505,
+  "macs": 263979008,
+  "WASS_LAMBDA": 1.0,
+  "WASS_BLUR": 0.05,
+  "WASS_GRID": 32
+ },
+ "best_epoch": 13,
+ "epochs_run": 23,
+ "thr": 0.691036572265625,
+ "patch_thr": 0.6932809948921204,
+ "val": {
+  "pixel_auroc": 0.8429626213559755,
+  "cell_auroc": 0.8645051582596673,
+  "cell_ap": 0.37527023589586267,
+  "cell_f1": 0.4729241877256318,
+  "cell_prec": 0.49433962264150944,
+  "cell_rec": 0.4532871972318339,
+  "cell_f1_05": 0.13235119401211834,
+  "pred_fire_frac": 0.04045492710480116,
+  "true_fire_frac": 0.0441187695595756,
+  "patch_auroc": 0.8290866632070577,
+  "patch_ap": 0.6504423590350004,
+  "patch_f1": 0.5935483870967742
+ },
+ "test": {
+  "pixel_auroc": 0.6835862385312628,
+  "cell_auroc": 0.677872383364374,
+  "cell_ap": 0.22768607463733076,
+  "cell_f1": 0.30144927536231886,
+  "cell_prec": 0.4342379958246347,
+  "cell_rec": 0.23085460599334073,
+  "cell_f1_05": 0.16328562538892347,
+  "pred_fire_frac": 0.0366291962988453,
+  "true_fire_frac": 0.06889959470826643,
+  "patch_auroc": 0.7171251585211198,
+  "patch_ap": 0.5149818932320173,
+  "patch_f1": 0.4810126582278481
+ }
+}

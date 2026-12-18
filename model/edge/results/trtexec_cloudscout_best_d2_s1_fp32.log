@@ -1,0 +1,1612 @@
+&&&& RUNNING TensorRT.trtexec [TensorRT v8201] # /usr/src/tensorrt/bin/trtexec --onnx=artifacts/cloudscout_best_d2_s1/model.onnx --saveEngine=artifacts/cloudscout_best_d2_s1/engine.fp32.trt --workspace=1024 --warmUp=2000 --duration=30 --avgRuns=100 --verbose
+[12/10/2021-12:15:06] [I] === Model Options ===
+[12/10/2021-12:15:06] [I] Format: ONNX
+[12/10/2021-12:15:06] [I] Model: artifacts/cloudscout_best_d2_s1/model.onnx
+[12/10/2021-12:15:06] [I] Output:
+[12/10/2021-12:15:06] [I] === Build Options ===
+[12/10/2021-12:15:06] [I] Max batch: explicit batch
+[12/10/2021-12:15:06] [I] Workspace: 1024 MiB
+[12/10/2021-12:15:06] [I] minTiming: 1
+[12/10/2021-12:15:06] [I] avgTiming: 8
+[12/10/2021-12:15:06] [I] Precision: FP32
+[12/10/2021-12:15:06] [I] Calibration: 
+[12/10/2021-12:15:06] [I] Refit: Disabled
+[12/10/2021-12:15:06] [I] Sparsity: Disabled
+[12/10/2021-12:15:06] [I] Safe mode: Disabled
+[12/10/2021-12:15:06] [I] DirectIO mode: Disabled
+[12/10/2021-12:15:06] [I] Restricted mode: Disabled
+[12/10/2021-12:15:06] [I] Save engine: artifacts/cloudscout_best_d2_s1/engine.fp32.trt
+[12/10/2021-12:15:06] [I] Load engine: 
+[12/10/2021-12:15:06] [I] Profiling verbosity: 0
+[12/10/2021-12:15:06] [I] Tactic sources: Using default tactic sources
+[12/10/2021-12:15:06] [I] timingCacheMode: local
+[12/10/2021-12:15:06] [I] timingCacheFile: 
+[12/10/2021-12:15:06] [I] Input(s)s format: fp32:CHW
+[12/10/2021-12:15:06] [I] Output(s)s format: fp32:CHW
+[12/10/2021-12:15:06] [I] Input build shapes: model
+[12/10/2021-12:15:06] [I] Input calibration shapes: model
+[12/10/2021-12:15:06] [I] === System Options ===
+[12/10/2021-12:15:06] [I] Device: 0
+[12/10/2021-12:15:06] [I] DLACore: 
+[12/10/2021-12:15:06] [I] Plugins:
+[12/10/2021-12:15:06] [I] === Inference Options ===
+[12/10/2021-12:15:06] [I] Batch: Explicit
+[12/10/2021-12:15:06] [I] Input inference shapes: model
+[12/10/2021-12:15:06] [I] Iterations: 10
+[12/10/2021-12:15:06] [I] Duration: 30s (+ 2000ms warm up)
+[12/10/2021-12:15:06] [I] Sleep time: 0ms
+[12/10/2021-12:15:06] [I] Idle time: 0ms
+[12/10/2021-12:15:06] [I] Streams: 1
+[12/10/2021-12:15:06] [I] ExposeDMA: Disabled
+[12/10/2021-12:15:06] [I] Data transfers: Enabled
+[12/10/2021-12:15:06] [I] Spin-wait: Disabled
+[12/10/2021-12:15:06] [I] Multithreading: Disabled
+[12/10/2021-12:15:06] [I] CUDA Graph: Disabled
+[12/10/2021-12:15:06] [I] Separate profiling: Disabled
+[12/10/2021-12:15:06] [I] Time Deserialize: Disabled
+[12/10/2021-12:15:06] [I] Time Refit: Disabled
+[12/10/2021-12:15:06] [I] Skip inference: Disabled
+[12/10/2021-12:15:06] [I] Inputs:
+[12/10/2021-12:15:06] [I] === Reporting Options ===
+[12/10/2021-12:15:06] [I] Verbose: Enabled
+[12/10/2021-12:15:06] [I] Averages: 100 inferences
+[12/10/2021-12:15:06] [I] Percentile: 99
+[12/10/2021-12:15:06] [I] Dump refittable layers:Disabled
+[12/10/2021-12:15:06] [I] Dump output: Disabled
+[12/10/2021-12:15:06] [I] Profile: Disabled
+[12/10/2021-12:15:06] [I] Export timing to JSON file: 
+[12/10/2021-12:15:06] [I] Export output to JSON file: 
+[12/10/2021-12:15:06] [I] Export profile to JSON file: 
+[12/10/2021-12:15:06] [I] 
+[12/10/2021-12:15:06] [I] === Device Information ===
+[12/10/2021-12:15:06] [I] Selected Device: NVIDIA Tegra X1
+[12/10/2021-12:15:06] [I] Compute Capability: 5.3
+[12/10/2021-12:15:06] [I] SMs: 1
+[12/10/2021-12:15:06] [I] Compute Clock Rate: 0.9216 GHz
+[12/10/2021-12:15:06] [I] Device Global Memory: 3964 MiB
+[12/10/2021-12:15:06] [I] Shared Memory per SM: 64 KiB
+[12/10/2021-12:15:06] [I] Memory Bus Width: 64 bits (ECC disabled)
+[12/10/2021-12:15:06] [I] Memory Clock Rate: 0.01275 GHz
+[12/10/2021-12:15:06] [I] 
+[12/10/2021-12:15:06] [I] TensorRT version: 8.2.1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::GridAnchor_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::GridAnchorRect_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::NMS_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::Reorg_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::Region_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::Clip_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::LReLU_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::PriorBox_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::Normalize_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::ScatterND version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::RPROI_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::BatchedNMS_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::BatchedNMSDynamic_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::FlattenConcat_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::CropAndResize version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::DetectionLayer_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::EfficientNMS_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::EfficientNMS_ONNX_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::EfficientNMS_TFTRT_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::Proposal version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::ProposalLayer_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::PyramidROIAlign_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::ResizeNearest_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::Split version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::SpecialSlice_TRT version 1
+[12/10/2021-12:15:06] [V] [TRT] Registered plugin creator - ::InstanceNormalization_TRT version 1
+[12/10/2021-12:15:07] [I] [TRT] [MemUsageChange] Init CUDA: CPU +229, GPU +0, now: CPU 248, GPU 3167 (MiB)
+[12/10/2021-12:15:08] [I] [TRT] [MemUsageSnapshot] Begin constructing builder kernel library: CPU 248 MiB, GPU 3167 MiB
+[12/10/2021-12:15:08] [I] [TRT] [MemUsageSnapshot] End constructing builder kernel library: CPU 278 MiB, GPU 3197 MiB
+[12/10/2021-12:15:08] [I] Start parsing network model
+[12/10/2021-12:15:08] [I] [TRT] ----------------------------------------------------------------
+[12/10/2021-12:15:08] [I] [TRT] Input filename:   artifacts/cloudscout_best_d2_s1/model.onnx
+[12/10/2021-12:15:08] [I] [TRT] ONNX IR version:  0.0.7
+[12/10/2021-12:15:08] [I] [TRT] Opset version:    13
+[12/10/2021-12:15:08] [I] [TRT] Producer name:    pytorch
+[12/10/2021-12:15:08] [I] [TRT] Producer version: 2.11.0
+[12/10/2021-12:15:08] [I] [TRT] Domain:           
+[12/10/2021-12:15:08] [I] [TRT] Model version:    0
+[12/10/2021-12:15:08] [I] [TRT] Doc string:       
+[12/10/2021-12:15:08] [I] [TRT] ----------------------------------------------------------------
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::GridAnchor_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::GridAnchorRect_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::NMS_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::Reorg_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::Region_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::Clip_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::LReLU_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::PriorBox_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::Normalize_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::ScatterND version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::RPROI_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::BatchedNMS_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::BatchedNMSDynamic_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::FlattenConcat_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::CropAndResize version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::DetectionLayer_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::EfficientNMS_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::EfficientNMS_ONNX_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::EfficientNMS_TFTRT_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::Proposal version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::ProposalLayer_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::PyramidROIAlign_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::ResizeNearest_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::Split version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::SpecialSlice_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Plugin creator already registered - ::InstanceNormalization_TRT version 1
+[12/10/2021-12:15:08] [V] [TRT] Adding network input: patch with dtype: float32, dimensions: (1, 13, 128, 128)
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: patch for ONNX tensor: patch
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.enc.0.weight
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.enc.0.bias
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.enc.1.weight
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.enc.1.bias
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.bottom.weight
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.bottom.bias
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.up.0.weight
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.up.0.bias
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.up.1.weight
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.up.1.bias
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.dec.0.weight
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.dec.0.bias
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.dec.1.weight
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.dec.1.bias
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.out.weight
+[12/10/2021-12:15:08] [V] [TRT] Importing initializer: net.out.bias
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/enc.0/Conv [Conv]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: patch
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.enc.0.weight
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.enc.0.bias
+[12/10/2021-12:15:08] [V] [TRT] /net/enc.0/Conv [Conv] inputs: [patch -> (1, 13, 128, 128)[FLOAT]], [net.enc.0.weight -> (16, 13, 3, 3)[FLOAT]], [net.enc.0.bias -> (16)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Convolution input dimensions: (1, 13, 128, 128)
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/enc.0/Conv for ONNX node: /net/enc.0/Conv
+[12/10/2021-12:15:08] [V] [TRT] Using kernel: (3, 3), strides: (1, 1), prepadding: (1, 1), postpadding: (1, 1), dilations: (1, 1), numOutputs: 16
+[12/10/2021-12:15:08] [V] [TRT] Convolution output dimensions: (1, 16, 128, 128)
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/enc.0/Conv_output_0 for ONNX tensor: /net/enc.0/Conv_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/enc.0/Conv [Conv] outputs: [/net/enc.0/Conv_output_0 -> (1, 16, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/Relu [Relu]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/enc.0/Conv_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Relu [Relu] inputs: [/net/enc.0/Conv_output_0 -> (1, 16, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/Relu for ONNX node: /net/Relu
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/Relu_output_0 for ONNX tensor: /net/Relu_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Relu [Relu] outputs: [/net/Relu_output_0 -> (1, 16, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/pool/MaxPool [MaxPool]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/Relu_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/pool/MaxPool [MaxPool] inputs: [/net/Relu_output_0 -> (1, 16, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/pool/MaxPool for ONNX node: /net/pool/MaxPool
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/pool/MaxPool_output_0 for ONNX tensor: /net/pool/MaxPool_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/pool/MaxPool [MaxPool] outputs: [/net/pool/MaxPool_output_0 -> (1, 16, 64, 64)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/enc.1/Conv [Conv]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/pool/MaxPool_output_0
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.enc.1.weight
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.enc.1.bias
+[12/10/2021-12:15:08] [V] [TRT] /net/enc.1/Conv [Conv] inputs: [/net/pool/MaxPool_output_0 -> (1, 16, 64, 64)[FLOAT]], [net.enc.1.weight -> (32, 16, 3, 3)[FLOAT]], [net.enc.1.bias -> (32)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Convolution input dimensions: (1, 16, 64, 64)
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/enc.1/Conv for ONNX node: /net/enc.1/Conv
+[12/10/2021-12:15:08] [V] [TRT] Using kernel: (3, 3), strides: (1, 1), prepadding: (1, 1), postpadding: (1, 1), dilations: (1, 1), numOutputs: 32
+[12/10/2021-12:15:08] [V] [TRT] Convolution output dimensions: (1, 32, 64, 64)
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/enc.1/Conv_output_0 for ONNX tensor: /net/enc.1/Conv_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/enc.1/Conv [Conv] outputs: [/net/enc.1/Conv_output_0 -> (1, 32, 64, 64)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/Relu_1 [Relu]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/enc.1/Conv_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Relu_1 [Relu] inputs: [/net/enc.1/Conv_output_0 -> (1, 32, 64, 64)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/Relu_1 for ONNX node: /net/Relu_1
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/Relu_1_output_0 for ONNX tensor: /net/Relu_1_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Relu_1 [Relu] outputs: [/net/Relu_1_output_0 -> (1, 32, 64, 64)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/pool_1/MaxPool [MaxPool]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/Relu_1_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/pool_1/MaxPool [MaxPool] inputs: [/net/Relu_1_output_0 -> (1, 32, 64, 64)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/pool_1/MaxPool for ONNX node: /net/pool_1/MaxPool
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/pool_1/MaxPool_output_0 for ONNX tensor: /net/pool_1/MaxPool_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/pool_1/MaxPool [MaxPool] outputs: [/net/pool_1/MaxPool_output_0 -> (1, 32, 32, 32)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/bottom/Conv [Conv]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/pool_1/MaxPool_output_0
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.bottom.weight
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.bottom.bias
+[12/10/2021-12:15:08] [V] [TRT] /net/bottom/Conv [Conv] inputs: [/net/pool_1/MaxPool_output_0 -> (1, 32, 32, 32)[FLOAT]], [net.bottom.weight -> (32, 32, 3, 3)[FLOAT]], [net.bottom.bias -> (32)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Convolution input dimensions: (1, 32, 32, 32)
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/bottom/Conv for ONNX node: /net/bottom/Conv
+[12/10/2021-12:15:08] [V] [TRT] Using kernel: (3, 3), strides: (1, 1), prepadding: (1, 1), postpadding: (1, 1), dilations: (1, 1), numOutputs: 32
+[12/10/2021-12:15:08] [V] [TRT] Convolution output dimensions: (1, 32, 32, 32)
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/bottom/Conv_output_0 for ONNX tensor: /net/bottom/Conv_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/bottom/Conv [Conv] outputs: [/net/bottom/Conv_output_0 -> (1, 32, 32, 32)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/Relu_2 [Relu]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/bottom/Conv_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Relu_2 [Relu] inputs: [/net/bottom/Conv_output_0 -> (1, 32, 32, 32)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/Relu_2 for ONNX node: /net/Relu_2
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/Relu_2_output_0 for ONNX tensor: /net/Relu_2_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Relu_2 [Relu] outputs: [/net/Relu_2_output_0 -> (1, 32, 32, 32)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/up.1/ConvTranspose [ConvTranspose]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/Relu_2_output_0
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.up.1.weight
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.up.1.bias
+[12/10/2021-12:15:08] [V] [TRT] /net/up.1/ConvTranspose [ConvTranspose] inputs: [/net/Relu_2_output_0 -> (1, 32, 32, 32)[FLOAT]], [net.up.1.weight -> (32, 32, 2, 2)[FLOAT]], [net.up.1.bias -> (32)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Running deconvolution with: 
+Padding mode: NOTSET
+Pre-padding: (0, 0)
+Post-padding: (0, 0)
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/up.1/ConvTranspose for ONNX node: /net/up.1/ConvTranspose
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/up.1/ConvTranspose_output_0 for ONNX tensor: /net/up.1/ConvTranspose_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/up.1/ConvTranspose [ConvTranspose] outputs: [/net/up.1/ConvTranspose_output_0 -> (1, 32, 64, 64)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/Relu_3 [Relu]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/up.1/ConvTranspose_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Relu_3 [Relu] inputs: [/net/up.1/ConvTranspose_output_0 -> (1, 32, 64, 64)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/Relu_3 for ONNX node: /net/Relu_3
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/Relu_3_output_0 for ONNX tensor: /net/Relu_3_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Relu_3 [Relu] outputs: [/net/Relu_3_output_0 -> (1, 32, 64, 64)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/Concat [Concat]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/Relu_3_output_0
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/Relu_1_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Concat [Concat] inputs: [/net/Relu_3_output_0 -> (1, 32, 64, 64)[FLOAT]], [/net/Relu_1_output_0 -> (1, 32, 64, 64)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/Concat for ONNX node: /net/Concat
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/Concat_output_0 for ONNX tensor: /net/Concat_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Concat [Concat] outputs: [/net/Concat_output_0 -> (1, 64, 64, 64)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/dec.1/Conv [Conv]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/Concat_output_0
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.dec.1.weight
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.dec.1.bias
+[12/10/2021-12:15:08] [V] [TRT] /net/dec.1/Conv [Conv] inputs: [/net/Concat_output_0 -> (1, 64, 64, 64)[FLOAT]], [net.dec.1.weight -> (16, 64, 3, 3)[FLOAT]], [net.dec.1.bias -> (16)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Convolution input dimensions: (1, 64, 64, 64)
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/dec.1/Conv for ONNX node: /net/dec.1/Conv
+[12/10/2021-12:15:08] [V] [TRT] Using kernel: (3, 3), strides: (1, 1), prepadding: (1, 1), postpadding: (1, 1), dilations: (1, 1), numOutputs: 16
+[12/10/2021-12:15:08] [V] [TRT] Convolution output dimensions: (1, 16, 64, 64)
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/dec.1/Conv_output_0 for ONNX tensor: /net/dec.1/Conv_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/dec.1/Conv [Conv] outputs: [/net/dec.1/Conv_output_0 -> (1, 16, 64, 64)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/Relu_4 [Relu]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/dec.1/Conv_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Relu_4 [Relu] inputs: [/net/dec.1/Conv_output_0 -> (1, 16, 64, 64)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/Relu_4 for ONNX node: /net/Relu_4
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/Relu_4_output_0 for ONNX tensor: /net/Relu_4_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Relu_4 [Relu] outputs: [/net/Relu_4_output_0 -> (1, 16, 64, 64)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/up.0/ConvTranspose [ConvTranspose]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/Relu_4_output_0
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.up.0.weight
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.up.0.bias
+[12/10/2021-12:15:08] [V] [TRT] /net/up.0/ConvTranspose [ConvTranspose] inputs: [/net/Relu_4_output_0 -> (1, 16, 64, 64)[FLOAT]], [net.up.0.weight -> (16, 16, 2, 2)[FLOAT]], [net.up.0.bias -> (16)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Running deconvolution with: 
+Padding mode: NOTSET
+Pre-padding: (0, 0)
+Post-padding: (0, 0)
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/up.0/ConvTranspose for ONNX node: /net/up.0/ConvTranspose
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/up.0/ConvTranspose_output_0 for ONNX tensor: /net/up.0/ConvTranspose_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/up.0/ConvTranspose [ConvTranspose] outputs: [/net/up.0/ConvTranspose_output_0 -> (1, 16, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/Relu_5 [Relu]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/up.0/ConvTranspose_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Relu_5 [Relu] inputs: [/net/up.0/ConvTranspose_output_0 -> (1, 16, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/Relu_5 for ONNX node: /net/Relu_5
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/Relu_5_output_0 for ONNX tensor: /net/Relu_5_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Relu_5 [Relu] outputs: [/net/Relu_5_output_0 -> (1, 16, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/Concat_1 [Concat]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/Relu_5_output_0
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/Relu_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Concat_1 [Concat] inputs: [/net/Relu_5_output_0 -> (1, 16, 128, 128)[FLOAT]], [/net/Relu_output_0 -> (1, 16, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/Concat_1 for ONNX node: /net/Concat_1
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/Concat_1_output_0 for ONNX tensor: /net/Concat_1_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Concat_1 [Concat] outputs: [/net/Concat_1_output_0 -> (1, 32, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/dec.0/Conv [Conv]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/Concat_1_output_0
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.dec.0.weight
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.dec.0.bias
+[12/10/2021-12:15:08] [V] [TRT] /net/dec.0/Conv [Conv] inputs: [/net/Concat_1_output_0 -> (1, 32, 128, 128)[FLOAT]], [net.dec.0.weight -> (16, 32, 3, 3)[FLOAT]], [net.dec.0.bias -> (16)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Convolution input dimensions: (1, 32, 128, 128)
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/dec.0/Conv for ONNX node: /net/dec.0/Conv
+[12/10/2021-12:15:08] [V] [TRT] Using kernel: (3, 3), strides: (1, 1), prepadding: (1, 1), postpadding: (1, 1), dilations: (1, 1), numOutputs: 16
+[12/10/2021-12:15:08] [V] [TRT] Convolution output dimensions: (1, 16, 128, 128)
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/dec.0/Conv_output_0 for ONNX tensor: /net/dec.0/Conv_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/dec.0/Conv [Conv] outputs: [/net/dec.0/Conv_output_0 -> (1, 16, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/Relu_6 [Relu]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/dec.0/Conv_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Relu_6 [Relu] inputs: [/net/dec.0/Conv_output_0 -> (1, 16, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/Relu_6 for ONNX node: /net/Relu_6
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/Relu_6_output_0 for ONNX tensor: /net/Relu_6_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/Relu_6 [Relu] outputs: [/net/Relu_6_output_0 -> (1, 16, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /net/out/Conv [Conv]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/Relu_6_output_0
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.out.weight
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: net.out.bias
+[12/10/2021-12:15:08] [V] [TRT] /net/out/Conv [Conv] inputs: [/net/Relu_6_output_0 -> (1, 16, 128, 128)[FLOAT]], [net.out.weight -> (1, 16, 1, 1)[FLOAT]], [net.out.bias -> (1)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Convolution input dimensions: (1, 16, 128, 128)
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /net/out/Conv for ONNX node: /net/out/Conv
+[12/10/2021-12:15:08] [V] [TRT] Using kernel: (1, 1), strides: (1, 1), prepadding: (0, 0), postpadding: (0, 0), dilations: (1, 1), numOutputs: 1
+[12/10/2021-12:15:08] [V] [TRT] Convolution output dimensions: (1, 1, 128, 128)
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /net/out/Conv_output_0 for ONNX tensor: /net/out/Conv_output_0
+[12/10/2021-12:15:08] [V] [TRT] /net/out/Conv [Conv] outputs: [/net/out/Conv_output_0 -> (1, 1, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /Sigmoid [Sigmoid]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /net/out/Conv_output_0
+[12/10/2021-12:15:08] [V] [TRT] /Sigmoid [Sigmoid] inputs: [/net/out/Conv_output_0 -> (1, 1, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /Sigmoid for ONNX node: /Sigmoid
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: prob_0 for ONNX tensor: prob
+[12/10/2021-12:15:08] [V] [TRT] /Sigmoid [Sigmoid] outputs: [prob -> (1, 1, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /AveragePool [AveragePool]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: prob
+[12/10/2021-12:15:08] [V] [TRT] /AveragePool [AveragePool] inputs: [prob -> (1, 1, 128, 128)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /AveragePool for ONNX node: /AveragePool
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: /AveragePool_output_0 for ONNX tensor: /AveragePool_output_0
+[12/10/2021-12:15:08] [V] [TRT] /AveragePool [AveragePool] outputs: [/AveragePool_output_0 -> (1, 1, 5, 5)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Parsing node: /ReduceMax [ReduceMax]
+[12/10/2021-12:15:08] [V] [TRT] Searching for input: /AveragePool_output_0
+[12/10/2021-12:15:08] [V] [TRT] /ReduceMax [ReduceMax] inputs: [/AveragePool_output_0 -> (1, 1, 5, 5)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Registering layer: /ReduceMax for ONNX node: /ReduceMax
+[12/10/2021-12:15:08] [V] [TRT] Registering tensor: patch_score_1 for ONNX tensor: patch_score
+[12/10/2021-12:15:08] [V] [TRT] /ReduceMax [ReduceMax] outputs: [patch_score -> (1)[FLOAT]], 
+[12/10/2021-12:15:08] [V] [TRT] Marking prob_0 as output: prob
+[12/10/2021-12:15:08] [V] [TRT] Marking patch_score_1 as output: patch_score
+[12/10/2021-12:15:08] [I] Finish parsing network model
+[12/10/2021-12:15:08] [V] [TRT] Applying generic optimizations to the graph for inference.
+[12/10/2021-12:15:08] [V] [TRT] Original: 22 layers
+[12/10/2021-12:15:08] [V] [TRT] After dead-layer removal: 22 layers
+[12/10/2021-12:15:08] [V] [TRT] After Myelin optimization: 22 layers
+[12/10/2021-12:15:08] [V] [TRT] Applying ScaleNodes fusions.
+[12/10/2021-12:15:08] [V] [TRT] After scale fusion: 22 layers
+[12/10/2021-12:15:08] [V] [TRT] Running: ConvReluFusion
+[12/10/2021-12:15:08] [V] [TRT] ConvReluFusion: Fusing /net/enc.0/Conv with /net/Relu
+[12/10/2021-12:15:08] [V] [TRT] Running: ConvReluFusion
+[12/10/2021-12:15:08] [V] [TRT] ConvReluFusion: Fusing /net/enc.1/Conv with /net/Relu_1
+[12/10/2021-12:15:08] [V] [TRT] Running: ConvReluFusion
+[12/10/2021-12:15:08] [V] [TRT] ConvReluFusion: Fusing /net/bottom/Conv with /net/Relu_2
+[12/10/2021-12:15:08] [V] [TRT] Running: DeconvReluFusion
+[12/10/2021-12:15:08] [V] [TRT] DeconvReluFusion: Fusing /net/up.1/ConvTranspose with /net/Relu_3
+[12/10/2021-12:15:08] [V] [TRT] Running: ConvReluFusion
+[12/10/2021-12:15:08] [V] [TRT] ConvReluFusion: Fusing /net/dec.1/Conv with /net/Relu_4
+[12/10/2021-12:15:08] [V] [TRT] Running: DeconvReluFusion
+[12/10/2021-12:15:08] [V] [TRT] DeconvReluFusion: Fusing /net/up.0/ConvTranspose with /net/Relu_5
+[12/10/2021-12:15:08] [V] [TRT] Running: ConvReluFusion
+[12/10/2021-12:15:08] [V] [TRT] ConvReluFusion: Fusing /net/dec.0/Conv with /net/Relu_6
+[12/10/2021-12:15:08] [V] [TRT] Running: ActivationToPointwiseConversion
+[12/10/2021-12:15:08] [V] [TRT] Swap the layer type of /Sigmoid from ACTIVATION to POINTWISE
+[12/10/2021-12:15:08] [V] [TRT] After vertical fusions: 15 layers
+[12/10/2021-12:15:08] [V] [TRT] After dupe layer removal: 15 layers
+[12/10/2021-12:15:08] [V] [TRT] After final dead-layer removal: 15 layers
+[12/10/2021-12:15:08] [V] [TRT] After tensor merging: 15 layers
+[12/10/2021-12:15:08] [V] [TRT] Eliminating concatenation /net/Concat_1
+[12/10/2021-12:15:08] [V] [TRT] Generating copy for /net/Relu_5_output_0 to /net/Concat_1_output_0 because input does not support striding.
+[12/10/2021-12:15:08] [V] [TRT] Generating copy for /net/Relu_output_0 to /net/Concat_1_output_0 because input does not support striding.
+[12/10/2021-12:15:08] [V] [TRT] Eliminating concatenation /net/Concat
+[12/10/2021-12:15:08] [V] [TRT] Generating copy for /net/Relu_3_output_0 to /net/Concat_output_0 because input does not support striding.
+[12/10/2021-12:15:08] [V] [TRT] Generating copy for /net/Relu_1_output_0 to /net/Concat_output_0 because input does not support striding.
+[12/10/2021-12:15:08] [V] [TRT] After concat removal: 17 layers
+[12/10/2021-12:15:08] [V] [TRT] Graph construction and optimization completed in 0.00506443 seconds.
+[12/10/2021-12:15:08] [I] [TRT] ---------- Layers Running on DLA ----------
+[12/10/2021-12:15:08] [I] [TRT] ---------- Layers Running on GPU ----------
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /net/enc.0/Conv + /net/Relu
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /net/pool/MaxPool
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /net/enc.1/Conv + /net/Relu_1
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /net/pool_1/MaxPool
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /net/bottom/Conv + /net/Relu_2
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /net/up.1/ConvTranspose + /net/Relu_3
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /net/Relu_3_output_0 copy
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /net/Relu_1_output_0 copy
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /net/dec.1/Conv + /net/Relu_4
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /net/up.0/ConvTranspose + /net/Relu_5
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /net/Relu_5_output_0 copy
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /net/Relu_output_0 copy
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /net/dec.0/Conv + /net/Relu_6
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /net/out/Conv
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] PWN(/Sigmoid)
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /AveragePool
+[12/10/2021-12:15:08] [I] [TRT] [GpuLayer] /ReduceMax
+[12/10/2021-12:15:09] [V] [TRT] Using cublas as a tactic source
+[12/10/2021-12:15:09] [I] [TRT] [MemUsageChange] Init cuBLAS/cuBLASLt: CPU +158, GPU +160, now: CPU 436, GPU 3358 (MiB)
+[12/10/2021-12:15:09] [V] [TRT] Using cuDNN as a tactic source
+[12/10/2021-12:15:11] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +241, GPU +241, now: CPU 677, GPU 3599 (MiB)
+[12/10/2021-12:15:11] [I] [TRT] Local timing cache in use. Profiling results in this builder pass will not be stored.
+[12/10/2021-12:15:11] [V] [TRT] Constructing optimization profile number 0 [1/1].
+[12/10/2021-12:15:11] [V] [TRT] Reserving memory for activation tensors. Host: 0 bytes Device: 917508 bytes
+[12/10/2021-12:15:11] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:11] [V] [TRT] *************** Autotuning Reformat: Float(212992,16384,128,1) -> Float(212992,1,1664,13) ***************
+[12/10/2021-12:15:11] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(patch -> <out>) (Reformat)
+[12/10/2021-12:15:11] [V] [TRT] Tactic: 1002 Time: 5.48818
+[12/10/2021-12:15:11] [V] [TRT] Tactic: 0 Time: 1.87572
+[12/10/2021-12:15:11] [V] [TRT] Fastest Tactic: 0 Time: 1.87572
+[12/10/2021-12:15:11] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:11] [V] [TRT] *************** Autotuning Reformat: Float(262144,16384,128,1) -> Float(262144,1,2048,16) ***************
+[12/10/2021-12:15:11] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(<in> -> /net/Relu_output_0) (Reformat)
+[12/10/2021-12:15:11] [V] [TRT] Tactic: 1002 Time: 2.51166
+[12/10/2021-12:15:11] [V] [TRT] Tactic: 0 Time: 2.30344
+[12/10/2021-12:15:11] [V] [TRT] Fastest Tactic: 0 Time: 2.30344
+[12/10/2021-12:15:11] [V] [TRT] *************** Autotuning Reformat: Float(262144,1,2048,16) -> Float(262144,16384,128,1) ***************
+[12/10/2021-12:15:11] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(<in> -> /net/Relu_output_0) (Reformat)
+[12/10/2021-12:15:11] [V] [TRT] Tactic: 1002 Time: 5.00325
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 3.02054
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 3.02054
+[12/10/2021-12:15:12] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(262144,1,2048,16) -> Float(262144,16384,128,1) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/Relu_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 4.88971
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 1.42292
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 1.42292
+[12/10/2021-12:15:12] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(65536,4096,64,1) -> Float(65536,1,1024,16) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(<in> -> /net/pool/MaxPool_output_0) (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 0.434121
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.398691
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.398691
+[12/10/2021-12:15:12] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(65536,4096,64,1) -> Float(65536,1,1024,16) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/pool/MaxPool_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 0.433972
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.398925
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.398925
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(65536,1,1024,16) -> Float(65536,4096,64,1) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/pool/MaxPool_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 1.20786
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.364629
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.364629
+[12/10/2021-12:15:12] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(131072,4096,64,1) -> Float(131072,1,2048,32) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(<in> -> /net/Relu_1_output_0) (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 1.20122
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.77515
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.77515
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(131072,1,2048,32) -> Float(131072,4096,64,1) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(<in> -> /net/Relu_1_output_0) (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 1.21672
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.717266
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.717266
+[12/10/2021-12:15:12] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(131072,1,2048,32) -> Float(131072,4096,64,1) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/Relu_1_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 1.21531
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.718216
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.718216
+[12/10/2021-12:15:12] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(32768,1024,32,1) -> Float(32768,1,1024,32) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(<in> -> /net/pool_1/MaxPool_output_0) (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 0.315143
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.203705
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.203705
+[12/10/2021-12:15:12] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(32768,1024,32,1) -> Float(32768,1,1024,32) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/pool_1/MaxPool_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 0.315898
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.20319
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.20319
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(32768,1,1024,32) -> Float(32768,1024,32,1) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/pool_1/MaxPool_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 0.3261
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.188542
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.188542
+[12/10/2021-12:15:12] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(32768,1024,32,1) -> Float(32768,1,1024,32) ***************
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(32768,1,1024,32) -> Float(32768,1024,32,1) ***************
+[12/10/2021-12:15:12] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(131072,4096,64,1) -> Float(262144,4096,64,1) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: /net/Relu_3_output_0 copy (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 0.789648
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.165013
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.165013
+[12/10/2021-12:15:12] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(131072,4096,64,1) -> Float(262144,1,4096,64) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: /net/Relu_3_output_0 copy (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 1.20243
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.77528
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.77528
+[12/10/2021-12:15:12] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(131072,1,2048,32) -> Float(262144,4096,64,1) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: /net/Relu_3_output_0 copy (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 1.21474
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.717812
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.717812
+[12/10/2021-12:15:12] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(131072,1,2048,32) -> Float(262144,1,4096,64) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: /net/Relu_3_output_0 copy (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 1.18055
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.776204
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.776204
+[12/10/2021-12:15:12] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:12] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(131072,4096,64,1) -> Float(262144,4096,64,1) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: /net/Relu_1_output_0 copy (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 0.788997
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.163796
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.163796
+[12/10/2021-12:15:12] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(131072,4096,64,1) -> Float(262144,1,4096,64) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: /net/Relu_1_output_0 copy (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 1.20372
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.775521
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.775521
+[12/10/2021-12:15:12] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(131072,1,2048,32) -> Float(262144,4096,64,1) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: /net/Relu_1_output_0 copy (Reformat)
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 1002 Time: 1.21541
+[12/10/2021-12:15:12] [V] [TRT] Tactic: 0 Time: 0.718294
+[12/10/2021-12:15:12] [V] [TRT] Fastest Tactic: 0 Time: 0.718294
+[12/10/2021-12:15:12] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:12] [V] [TRT] *************** Autotuning Reformat: Float(131072,1,2048,32) -> Float(262144,1,4096,64) ***************
+[12/10/2021-12:15:12] [V] [TRT] --------------- Timing Runner: /net/Relu_1_output_0 copy (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 1.18031
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 0 Time: 0.774948
+[12/10/2021-12:15:13] [V] [TRT] Fastest Tactic: 0 Time: 0.774948
+[12/10/2021-12:15:13] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:13] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(262144,4096,64,1) -> Float(262144,1,4096,64) ***************
+[12/10/2021-12:15:13] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/Concat_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 1.0057
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 0 Time: 1.5374
+[12/10/2021-12:15:13] [V] [TRT] Fastest Tactic: 1002 Time: 1.0057
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(262144,1,4096,64) -> Float(262144,4096,64,1) ***************
+[12/10/2021-12:15:13] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/Concat_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 0.911536
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 0 Time: 1.06674
+[12/10/2021-12:15:13] [V] [TRT] Fastest Tactic: 1002 Time: 0.911536
+[12/10/2021-12:15:13] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(65536,4096,64,1) -> Float(65536,1,1024,16) ***************
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(65536,1,1024,16) -> Float(65536,4096,64,1) ***************
+[12/10/2021-12:15:13] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(262144,16384,128,1) -> Float(524288,16384,128,1) ***************
+[12/10/2021-12:15:13] [V] [TRT] --------------- Timing Runner: /net/Relu_5_output_0 copy (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 1.17372
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 0 Time: 0.190338
+[12/10/2021-12:15:13] [V] [TRT] Fastest Tactic: 0 Time: 0.190338
+[12/10/2021-12:15:13] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(262144,16384,128,1) -> Float(524288,1,4096,32) ***************
+[12/10/2021-12:15:13] [V] [TRT] --------------- Timing Runner: /net/Relu_5_output_0 copy (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 1.25739
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 0 Time: 1.15433
+[12/10/2021-12:15:13] [V] [TRT] Fastest Tactic: 0 Time: 1.15433
+[12/10/2021-12:15:13] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(262144,1,2048,16) -> Float(524288,16384,128,1) ***************
+[12/10/2021-12:15:13] [V] [TRT] --------------- Timing Runner: /net/Relu_5_output_0 copy (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 3.58204
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 0 Time: 1.06512
+[12/10/2021-12:15:13] [V] [TRT] Fastest Tactic: 0 Time: 1.06512
+[12/10/2021-12:15:13] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(262144,1,2048,16) -> Float(524288,1,4096,32) ***************
+[12/10/2021-12:15:13] [V] [TRT] --------------- Timing Runner: /net/Relu_5_output_0 copy (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 2.80724
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 0 Time: 0.924557
+[12/10/2021-12:15:13] [V] [TRT] Fastest Tactic: 0 Time: 0.924557
+[12/10/2021-12:15:13] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:13] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(262144,16384,128,1) -> Float(524288,16384,128,1) ***************
+[12/10/2021-12:15:13] [V] [TRT] --------------- Timing Runner: /net/Relu_output_0 copy (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 0.941582
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 0 Time: 0.165091
+[12/10/2021-12:15:13] [V] [TRT] Fastest Tactic: 0 Time: 0.165091
+[12/10/2021-12:15:13] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(262144,16384,128,1) -> Float(524288,1,4096,32) ***************
+[12/10/2021-12:15:13] [V] [TRT] --------------- Timing Runner: /net/Relu_output_0 copy (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 1.00929
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 0 Time: 0.925618
+[12/10/2021-12:15:13] [V] [TRT] Fastest Tactic: 0 Time: 0.925618
+[12/10/2021-12:15:13] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(262144,1,2048,16) -> Float(524288,16384,128,1) ***************
+[12/10/2021-12:15:13] [V] [TRT] --------------- Timing Runner: /net/Relu_output_0 copy (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 2.86906
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 0 Time: 0.855325
+[12/10/2021-12:15:13] [V] [TRT] Fastest Tactic: 0 Time: 0.855325
+[12/10/2021-12:15:13] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(262144,1,2048,16) -> Float(524288,1,4096,32) ***************
+[12/10/2021-12:15:13] [V] [TRT] --------------- Timing Runner: /net/Relu_output_0 copy (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 2.80768
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 0 Time: 0.925332
+[12/10/2021-12:15:13] [V] [TRT] Fastest Tactic: 0 Time: 0.925332
+[12/10/2021-12:15:13] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reformat Tactic: 0
+[12/10/2021-12:15:13] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(524288,16384,128,1) -> Float(524288,1,4096,32) ***************
+[12/10/2021-12:15:13] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/Concat_1_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 2.39216
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 0 Time: 1.53579
+[12/10/2021-12:15:13] [V] [TRT] Fastest Tactic: 0 Time: 1.53579
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(524288,1,4096,32) -> Float(524288,16384,128,1) ***************
+[12/10/2021-12:15:13] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/Concat_1_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 2.41772
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 0 Time: 1.79656
+[12/10/2021-12:15:13] [V] [TRT] Fastest Tactic: 0 Time: 1.79656
+[12/10/2021-12:15:13] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(262144,16384,128,1) -> Float(262144,1,2048,16) ***************
+[12/10/2021-12:15:13] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/Relu_6_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 0.721764
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 0 Time: 0.661621
+[12/10/2021-12:15:13] [V] [TRT] Fastest Tactic: 0 Time: 0.661621
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(262144,1,2048,16) -> Float(262144,16384,128,1) ***************
+[12/10/2021-12:15:13] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:13] [V] [TRT] *************** Autotuning Reformat: Float(16384,16384,128,1) -> Float(16384,1,128,1) ***************
+[12/10/2021-12:15:13] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/out/Conv_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:13] [V] [TRT] Tactic: 1002 Time: 0.0499086
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 0 Time: 0.0457226
+[12/10/2021-12:15:14] [V] [TRT] Fastest Tactic: 0 Time: 0.0457226
+[12/10/2021-12:15:14] [V] [TRT] *************** Autotuning Reformat: Float(16384,16384,128,1) -> Float(16384,16384:32,128,1) ***************
+[12/10/2021-12:15:14] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/out/Conv_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 1002 Time: 2.03397
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 0 Time: 2.09881
+[12/10/2021-12:15:14] [V] [TRT] Fastest Tactic: 1002 Time: 2.03397
+[12/10/2021-12:15:14] [V] [TRT] *************** Autotuning Reformat: Float(16384,1,128,1) -> Float(16384,16384,128,1) ***************
+[12/10/2021-12:15:14] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/out/Conv_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 1002 Time: 0.050078
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 0 Time: 0.043392
+[12/10/2021-12:15:14] [V] [TRT] Fastest Tactic: 0 Time: 0.043392
+[12/10/2021-12:15:14] [V] [TRT] *************** Autotuning Reformat: Float(16384,1,128,1) -> Float(16384,16384:32,128,1) ***************
+[12/10/2021-12:15:14] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/out/Conv_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 1002 Time: 1.9035
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 0 Time: 2.09493
+[12/10/2021-12:15:14] [V] [TRT] Fastest Tactic: 1002 Time: 1.9035
+[12/10/2021-12:15:14] [V] [TRT] *************** Autotuning Reformat: Float(16384,16384:32,128,1) -> Float(16384,16384,128,1) ***************
+[12/10/2021-12:15:14] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/out/Conv_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 1002 Time: 1.93839
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 0 Time: 0.0658724
+[12/10/2021-12:15:14] [V] [TRT] Fastest Tactic: 0 Time: 0.0658724
+[12/10/2021-12:15:14] [V] [TRT] *************** Autotuning Reformat: Float(16384,16384:32,128,1) -> Float(16384,1,128,1) ***************
+[12/10/2021-12:15:14] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(/net/out/Conv_output_0 -> <out>) (Reformat)
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 1002 Time: 1.93294
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 0 Time: 0.0646549
+[12/10/2021-12:15:14] [V] [TRT] Fastest Tactic: 0 Time: 0.0646549
+[12/10/2021-12:15:14] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:14] [V] [TRT] *************** Autotuning Reformat: Float(16384,1,128,1) -> Float(16384,16384,128,1) ***************
+[12/10/2021-12:15:14] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(<in> -> prob) (Reformat)
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 1002 Time: 0.0446679
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 0 Time: 0.038815
+[12/10/2021-12:15:14] [V] [TRT] Fastest Tactic: 0 Time: 0.038815
+[12/10/2021-12:15:14] [V] [TRT] *************** Autotuning Reformat: Float(16384,16384:32,128,1) -> Float(16384,16384,128,1) ***************
+[12/10/2021-12:15:14] [V] [TRT] --------------- Timing Runner: Optimizer Reformat(<in> -> prob) (Reformat)
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 1002 Time: 1.69339
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 0 Time: 0.0630141
+[12/10/2021-12:15:14] [V] [TRT] Fastest Tactic: 0 Time: 0.0630141
+[12/10/2021-12:15:14] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:14] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:14] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:14] [V] [TRT] =============== Computing reformatting costs
+[12/10/2021-12:15:14] [V] [TRT] =============== Computing costs for 
+[12/10/2021-12:15:14] [V] [TRT] *************** Autotuning format combination: Float(212992,16384,128,1) -> Float(262144,16384,128,1) ***************
+[12/10/2021-12:15:14] [V] [TRT] --------------- Timing Runner: /net/enc.0/Conv + /net/Relu (FusedConvActConvolution)
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 524287 Time: 1.18023
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 1966079 Time: 1.87824
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 2031615 Time: 2.00482
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 2883583 Time: 3.58947
+[12/10/2021-12:15:14] [V] [TRT] Tactic: 4390911 Time: 1.92303
+[12/10/2021-12:15:15] [V] [TRT] Tactic: 5963775 Time: 1.69968
+[12/10/2021-12:15:15] [V] [TRT] Tactic: 6881279 Time: 1.62083
+[12/10/2021-12:15:15] [V] [TRT] Tactic: 8585215 Time: 0.908177
+[12/10/2021-12:15:15] [V] [TRT] Tactic: 8978431 Time: 1.59022
+[12/10/2021-12:15:15] [V] [TRT] Tactic: 9502719 Time: 1.79761
+[12/10/2021-12:15:15] [V] [TRT] Tactic: 10092543 Time: 1.76509
+[12/10/2021-12:15:15] [V] [TRT] Tactic: 10289151 Time: 1.56632
+[12/10/2021-12:15:15] [V] [TRT] Fastest Tactic: 8585215 Time: 0.908177
+[12/10/2021-12:15:15] [V] [TRT] --------------- Timing Runner: /net/enc.0/Conv + /net/Relu (CudaDepthwiseConvolution)
+[12/10/2021-12:15:15] [V] [TRT] CudaDepthwiseConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:15] [V] [TRT] --------------- Timing Runner: /net/enc.0/Conv + /net/Relu (CudnnConvolution)
+[12/10/2021-12:15:17] [V] [TRT] Tactic: 0 Time: 1.8909
+[12/10/2021-12:15:17] [V] [TRT] Tactic: 1 Time: 1.24307
+[12/10/2021-12:15:17] [V] [TRT] Tactic: 2 Time: 4.82633
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 4 Time: 49.4202
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 5 Time: 10.7942
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 6 Time: 1.15501
+[12/10/2021-12:15:18] [V] [TRT] Fastest Tactic: 6 Time: 1.15501
+[12/10/2021-12:15:18] [V] [TRT] --------------- Timing Runner: /net/enc.0/Conv + /net/Relu (CaskConvolution)
+[12/10/2021-12:15:18] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x32_relu_medium_nn_v1 Tactic: 1062367460111450758
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 1062367460111450758 Time: 1.02846
+[12/10/2021-12:15:18] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x32_relu_large_nn_v0 Tactic: 1754984623894446479
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 1754984623894446479 Time: 1.0654
+[12/10/2021-12:15:18] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x128_relu_large_nn_v0 Tactic: 3611739942397549984
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 3611739942397549984 Time: 3.26006
+[12/10/2021-12:15:18] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148n_nt_v1 Tactic: 3827454225649558724
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 3827454225649558724 Time: 1.33472
+[12/10/2021-12:15:18] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x64_relu_large_nn_v1 Tactic: 4337000649858996379
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 4337000649858996379 Time: 1.60037
+[12/10/2021-12:15:18] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x128_relu_medium_nn_v1 Tactic: 4501471010995462441
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 4501471010995462441 Time: 3.12604
+[12/10/2021-12:15:18] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x64_relu_small_nn_v1 Tactic: 5137655947464784826
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 5137655947464784826 Time: 1.53855
+[12/10/2021-12:15:18] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x128_relu_small_nn_v0 Tactic: 5288347012147084929
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 5288347012147084929 Time: 3.19998
+[12/10/2021-12:15:18] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148m_nt_v1 Tactic: 5921334924264294896
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 5921334924264294896 Time: 0.89211
+[12/10/2021-12:15:18] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x64_relu_medium_nn_v1 Tactic: 6645123197870846056
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 6645123197870846056 Time: 1.57611
+[12/10/2021-12:15:18] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x32_relu_small_nn_v0 Tactic: 7144526460361122478
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 7144526460361122478 Time: 0.996667
+[12/10/2021-12:15:18] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148t_nt_v1 Tactic: 7852627285308570038
+[12/10/2021-12:15:18] [V] [TRT] Tactic: 7852627285308570038 Time: 1.38023
+[12/10/2021-12:15:19] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x128_relu_large_nn_v1 Tactic: -9137461792520977713
+[12/10/2021-12:15:19] [V] [TRT] Tactic: -9137461792520977713 Time: 3.23774
+[12/10/2021-12:15:19] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148n_nt_v0 Tactic: -8776506421218919509
+[12/10/2021-12:15:19] [V] [TRT] Tactic: -8776506421218919509 Time: 1.31888
+[12/10/2021-12:15:19] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x128_relu_medium_nn_v0 Tactic: -8262349710178828730
+[12/10/2021-12:15:19] [V] [TRT] Tactic: -8262349710178828730 Time: 3.20643
+[12/10/2021-12:15:19] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x64_relu_large_nn_v0 Tactic: -8133971918129952780
+[12/10/2021-12:15:19] [V] [TRT] Tactic: -8133971918129952780 Time: 1.74077
+[12/10/2021-12:15:19] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x32_relu_large_nn_v1 Tactic: -6092040395344634144
+[12/10/2021-12:15:19] [V] [TRT] Tactic: -6092040395344634144 Time: 1.06139
+[12/10/2021-12:15:19] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x32_relu_medium_nn_v0 Tactic: -4787320710726427159
+[12/10/2021-12:15:19] [V] [TRT] Tactic: -4787320710726427159 Time: 1.06304
+[12/10/2021-12:15:19] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x32_relu_small_nn_v1 Tactic: -3456450830548107839
+[12/10/2021-12:15:19] [V] [TRT] Tactic: -3456450830548107839 Time: 0.961465
+[12/10/2021-12:15:19] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148t_nt_v0 Tactic: -2318106587342035239
+[12/10/2021-12:15:19] [V] [TRT] Tactic: -2318106587342035239 Time: 1.32303
+[12/10/2021-12:15:19] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_mobile_relu_tile148t_nt_v0 Tactic: -1343271414618805657
+[12/10/2021-12:15:19] [V] [TRT] Tactic: -1343271414618805657 Time: 0.86974
+[12/10/2021-12:15:19] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x64_relu_medium_nn_v0 Tactic: -1218658103698133241
+[12/10/2021-12:15:19] [V] [TRT] Tactic: -1218658103698133241 Time: 1.70638
+[12/10/2021-12:15:19] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x64_relu_small_nn_v0 Tactic: -836875257600482091
+[12/10/2021-12:15:19] [V] [TRT] Tactic: -836875257600482091 Time: 1.62983
+[12/10/2021-12:15:19] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_128x128_relu_small_nn_v1 Tactic: -410470605513481746
+[12/10/2021-12:15:19] [V] [TRT] Tactic: -410470605513481746 Time: 3.06296
+[12/10/2021-12:15:19] [V] [TRT] Fastest Tactic: -1343271414618805657 Time: 0.86974
+[12/10/2021-12:15:19] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: CaskConvolution Tactic: -1343271414618805657
+[12/10/2021-12:15:19] [V] [TRT] *************** Autotuning format combination: Float(212992,1,1664,13) -> Float(262144,1,2048,16) ***************
+[12/10/2021-12:15:19] [V] [TRT] --------------- Timing Runner: /net/enc.0/Conv + /net/Relu (CudnnConvolution)
+[12/10/2021-12:15:19] [V] [TRT] CudnnConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:19] [V] [TRT] --------------- Timing Runner: /net/enc.0/Conv + /net/Relu (CaskConvolution)
+[12/10/2021-12:15:19] [V] [TRT] CaskConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:19] [V] [TRT] =============== Computing costs for 
+[12/10/2021-12:15:19] [V] [TRT] *************** Autotuning format combination: Float(262144,16384,128,1) -> Float(65536,4096,64,1) ***************
+[12/10/2021-12:15:19] [V] [TRT] --------------- Timing Runner: /net/pool/MaxPool (TiledPooling)
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 5505281 Time: 0.21317
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 5570817 Time: 0.127864
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 5636353 Time: 0.110319
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 5701889 Time: 0.0879753
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 5767425 Time: 0.0957877
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 5832961 Time: 0.0837565
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 5898497 Time: 0.0869203
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 5964033 Time: 0.0774155
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 6029569 Time: 0.209649
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 6095105 Time: 0.125612
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 6160641 Time: 0.107845
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 6226177 Time: 0.0854169
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 6291713 Time: 0.0929491
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 6357249 Time: 0.0778252
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 6422785 Time: 0.0820377
+[12/10/2021-12:15:19] [V] [TRT] Tactic: 6488321 Time: 0.0764516
+[12/10/2021-12:15:19] [V] [TRT] Fastest Tactic: 6488321 Time: 0.0764516
+[12/10/2021-12:15:19] [V] [TRT] --------------- Timing Runner: /net/pool/MaxPool (CudnnPooling)
+[12/10/2021-12:15:19] [V] [TRT] Tactic: -1 Time: 0.119069
+[12/10/2021-12:15:19] [V] [TRT] Fastest Tactic: -1 Time: 0.119069
+[12/10/2021-12:15:19] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: TiledPooling Tactic: 6488321
+[12/10/2021-12:15:19] [V] [TRT] =============== Computing costs for 
+[12/10/2021-12:15:19] [V] [TRT] *************** Autotuning format combination: Float(65536,4096,64,1) -> Float(131072,4096,64,1) ***************
+[12/10/2021-12:15:19] [V] [TRT] --------------- Timing Runner: /net/enc.1/Conv + /net/Relu_1 (FusedConvActConvolution)
+[12/10/2021-12:15:19] [V] [TRT] FusedConvActConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:19] [V] [TRT] --------------- Timing Runner: /net/enc.1/Conv + /net/Relu_1 (CudaDepthwiseConvolution)
+[12/10/2021-12:15:19] [V] [TRT] CudaDepthwiseConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:19] [V] [TRT] --------------- Timing Runner: /net/enc.1/Conv + /net/Relu_1 (CudnnConvolution)
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 0 Time: 0.634199
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 1 Time: 0.633717
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 2 Time: 1.50531
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 4 Time: 27.754
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 5 Time: 7.99536
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 6 Time: 0.363834
+[12/10/2021-12:15:20] [V] [TRT] Fastest Tactic: 6 Time: 0.363834
+[12/10/2021-12:15:20] [V] [TRT] --------------- Timing Runner: /net/enc.1/Conv + /net/Relu_1 (CaskConvolution)
+[12/10/2021-12:15:20] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x32_relu_medium_nn_v1 Tactic: 1062367460111450758
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 1062367460111450758 Time: 0.315163
+[12/10/2021-12:15:20] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x32_relu_large_nn_v0 Tactic: 1754984623894446479
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 1754984623894446479 Time: 0.325547
+[12/10/2021-12:15:20] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x128_relu_large_nn_v0 Tactic: 3611739942397549984
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 3611739942397549984 Time: 0.93026
+[12/10/2021-12:15:20] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148n_nt_v1 Tactic: 3827454225649558724
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 3827454225649558724 Time: 0.331921
+[12/10/2021-12:15:20] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x64_relu_large_nn_v1 Tactic: 4337000649858996379
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 4337000649858996379 Time: 0.486491
+[12/10/2021-12:15:20] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x128_relu_medium_nn_v1 Tactic: 4501471010995462441
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 4501471010995462441 Time: 0.920938
+[12/10/2021-12:15:20] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x64_relu_small_nn_v1 Tactic: 5137655947464784826
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 5137655947464784826 Time: 0.463665
+[12/10/2021-12:15:20] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x128_relu_small_nn_v0 Tactic: 5288347012147084929
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 5288347012147084929 Time: 0.91237
+[12/10/2021-12:15:20] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148m_nt_v1 Tactic: 5921334924264294896
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 5921334924264294896 Time: 0.22666
+[12/10/2021-12:15:20] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x64_relu_medium_nn_v1 Tactic: 6645123197870846056
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 6645123197870846056 Time: 0.477585
+[12/10/2021-12:15:20] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x32_relu_small_nn_v0 Tactic: 7144526460361122478
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 7144526460361122478 Time: 0.30293
+[12/10/2021-12:15:20] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148t_nt_v1 Tactic: 7852627285308570038
+[12/10/2021-12:15:20] [V] [TRT] Tactic: 7852627285308570038 Time: 0.348359
+[12/10/2021-12:15:20] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x128_relu_large_nn_v1 Tactic: -9137461792520977713
+[12/10/2021-12:15:20] [V] [TRT] Tactic: -9137461792520977713 Time: 0.948535
+[12/10/2021-12:15:21] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148n_nt_v0 Tactic: -8776506421218919509
+[12/10/2021-12:15:21] [V] [TRT] Tactic: -8776506421218919509 Time: 0.339186
+[12/10/2021-12:15:21] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x128_relu_medium_nn_v0 Tactic: -8262349710178828730
+[12/10/2021-12:15:21] [V] [TRT] Tactic: -8262349710178828730 Time: 0.933203
+[12/10/2021-12:15:21] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x64_relu_large_nn_v0 Tactic: -8133971918129952780
+[12/10/2021-12:15:21] [V] [TRT] Tactic: -8133971918129952780 Time: 0.504264
+[12/10/2021-12:15:21] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x32_relu_large_nn_v1 Tactic: -6092040395344634144
+[12/10/2021-12:15:21] [V] [TRT] Tactic: -6092040395344634144 Time: 0.326159
+[12/10/2021-12:15:21] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x32_relu_medium_nn_v0 Tactic: -4787320710726427159
+[12/10/2021-12:15:21] [V] [TRT] Tactic: -4787320710726427159 Time: 0.323945
+[12/10/2021-12:15:21] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x32_relu_small_nn_v1 Tactic: -3456450830548107839
+[12/10/2021-12:15:21] [V] [TRT] Tactic: -3456450830548107839 Time: 0.290007
+[12/10/2021-12:15:21] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148t_nt_v0 Tactic: -2318106587342035239
+[12/10/2021-12:15:21] [V] [TRT] Tactic: -2318106587342035239 Time: 0.343554
+[12/10/2021-12:15:21] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_mobile_relu_tile148t_nt_v0 Tactic: -1343271414618805657
+[12/10/2021-12:15:21] [V] [TRT] Tactic: -1343271414618805657 Time: 0.222467
+[12/10/2021-12:15:21] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x64_relu_medium_nn_v0 Tactic: -1218658103698133241
+[12/10/2021-12:15:21] [V] [TRT] Tactic: -1218658103698133241 Time: 0.514232
+[12/10/2021-12:15:21] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x64_relu_small_nn_v0 Tactic: -836875257600482091
+[12/10/2021-12:15:21] [V] [TRT] Tactic: -836875257600482091 Time: 0.497591
+[12/10/2021-12:15:21] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x128_relu_small_nn_v1 Tactic: -410470605513481746
+[12/10/2021-12:15:21] [V] [TRT] Tactic: -410470605513481746 Time: 0.894349
+[12/10/2021-12:15:21] [V] [TRT] Fastest Tactic: -1343271414618805657 Time: 0.222467
+[12/10/2021-12:15:21] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: CaskConvolution Tactic: -1343271414618805657
+[12/10/2021-12:15:21] [V] [TRT] *************** Autotuning format combination: Float(65536,1,1024,16) -> Float(131072,1,2048,32) ***************
+[12/10/2021-12:15:21] [V] [TRT] --------------- Timing Runner: /net/enc.1/Conv + /net/Relu_1 (CudnnConvolution)
+[12/10/2021-12:15:21] [V] [TRT] CudnnConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:21] [V] [TRT] --------------- Timing Runner: /net/enc.1/Conv + /net/Relu_1 (CaskConvolution)
+[12/10/2021-12:15:21] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x32_sliced1x4_ldg4_relu_exp_small_nhwc_tn_v1 Tactic: -9153228964338181824
+[12/10/2021-12:15:21] [V] [TRT] Tactic: -9153228964338181824 Time: 0.686641
+[12/10/2021-12:15:21] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_128x64_sliced1x2_ldg4_relu_exp_small_nhwc_tn_v1 Tactic: -7394439838318485025
+[12/10/2021-12:15:21] [V] [TRT] Tactic: -7394439838318485025 Time: 0.49722
+[12/10/2021-12:15:21] [V] [TRT] Fastest Tactic: -7394439838318485025 Time: 0.49722
+[12/10/2021-12:15:21] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: CaskConvolution Tactic: -7394439838318485025
+[12/10/2021-12:15:21] [V] [TRT] =============== Computing costs for 
+[12/10/2021-12:15:21] [V] [TRT] *************** Autotuning format combination: Float(131072,4096,64,1) -> Float(32768,1024,32,1) ***************
+[12/10/2021-12:15:21] [V] [TRT] --------------- Timing Runner: /net/pool_1/MaxPool (TiledPooling)
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 5505281 Time: 0.109577
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 5570817 Time: 0.0662889
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 5636353 Time: 0.0542578
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 5701889 Time: 0.0466407
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 5767425 Time: 0.0453646
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 5832961 Time: 0.0441535
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 5898497 Time: 0.0418098
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 5964033 Time: 0.0411005
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 6029569 Time: 0.107422
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 6095105 Time: 0.065768
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 6160641 Time: 0.0527276
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 6226177 Time: 0.0452084
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 6291713 Time: 0.0438931
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 6357249 Time: 0.0419726
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 6422785 Time: 0.0413216
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 6488321 Time: 0.0403839
+[12/10/2021-12:15:21] [V] [TRT] Fastest Tactic: 6488321 Time: 0.0403839
+[12/10/2021-12:15:21] [V] [TRT] --------------- Timing Runner: /net/pool_1/MaxPool (CudnnPooling)
+[12/10/2021-12:15:21] [V] [TRT] Tactic: -1 Time: 0.0628645
+[12/10/2021-12:15:21] [V] [TRT] Fastest Tactic: -1 Time: 0.0628645
+[12/10/2021-12:15:21] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: TiledPooling Tactic: 6488321
+[12/10/2021-12:15:21] [V] [TRT] =============== Computing costs for 
+[12/10/2021-12:15:21] [V] [TRT] *************** Autotuning format combination: Float(32768,1024,32,1) -> Float(32768,1024,32,1) ***************
+[12/10/2021-12:15:21] [V] [TRT] --------------- Timing Runner: /net/bottom/Conv + /net/Relu_2 (FusedConvActConvolution)
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 524287 Time: 0.167988
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 720895 Time: 0.289128
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 983039 Time: 0.261016
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 1048575 Time: 0.170729
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 1703935 Time: 0.160221
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 1769471 Time: 0.33483
+[12/10/2021-12:15:21] [V] [TRT] Tactic: 1966079 Time: 0.238171
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 2031615 Time: 0.286575
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 2228223 Time: 0.190358
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 2424831 Time: 0.19944
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 2621439 Time: 0.190775
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 2752511 Time: 0.304896
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 2818047 Time: 0.754824
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 2883583 Time: 0.493424
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 3014655 Time: 0.164336
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 3145727 Time: 0.297305
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 3473407 Time: 0.509831
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 3604479 Time: 0.162305
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 3735551 Time: 0.455606
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 4390911 Time: 0.296028
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 5046271 Time: 0.174551
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 5963775 Time: 0.258646
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 6160383 Time: 0.163535
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 6488063 Time: 0.192031
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 6881279 Time: 0.260332
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 7274495 Time: 0.339225
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 7864319 Time: 0.209811
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 7995391 Time: 0.247884
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 8585215 Time: 0.171243
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 8847359 Time: 0.209108
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 8978431 Time: 0.257103
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 9043967 Time: 0.180989
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 9175039 Time: 0.161973
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 9502719 Time: 0.302129
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 9830399 Time: 0.469499
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 9961471 Time: 0.18724
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 10027007 Time: 0.17791
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 10092543 Time: 0.29737
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 10289151 Time: 0.239967
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 10485759 Time: 0.167734
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 10682367 Time: 0.188704
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 10813439 Time: 0.246237
+[12/10/2021-12:15:22] [V] [TRT] Fastest Tactic: 1703935 Time: 0.160221
+[12/10/2021-12:15:22] [V] [TRT] --------------- Timing Runner: /net/bottom/Conv + /net/Relu_2 (CudaDepthwiseConvolution)
+[12/10/2021-12:15:22] [V] [TRT] CudaDepthwiseConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:22] [V] [TRT] --------------- Timing Runner: /net/bottom/Conv + /net/Relu_2 (CudnnConvolution)
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 0 Time: 0.719453
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 1 Time: 0.190371
+[12/10/2021-12:15:22] [V] [TRT] Tactic: 2 Time: 0.735625
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 4 Time: 7.5115
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 5 Time: 4.33096
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 6 Time: 0.146094
+[12/10/2021-12:15:23] [V] [TRT] Fastest Tactic: 6 Time: 0.146094
+[12/10/2021-12:15:23] [V] [TRT] --------------- Timing Runner: /net/bottom/Conv + /net/Relu_2 (CaskConvolution)
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x32_relu_medium_nn_v1 Tactic: 1062367460111450758
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 1062367460111450758 Time: 0.163659
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x32_relu_large_nn_v0 Tactic: 1754984623894446479
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 1754984623894446479 Time: 0.17306
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x128_relu_large_nn_v0 Tactic: 3611739942397549984
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 3611739942397549984 Time: 0.436862
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148n_nt_v1 Tactic: 3827454225649558724
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 3827454225649558724 Time: 0.116536
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x64_relu_large_nn_v1 Tactic: 4337000649858996379
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 4337000649858996379 Time: 0.236888
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x128_relu_medium_nn_v1 Tactic: 4501471010995462441
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 4501471010995462441 Time: 0.431517
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x64_relu_small_nn_v1 Tactic: 5137655947464784826
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 5137655947464784826 Time: 0.222051
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x128_relu_small_nn_v0 Tactic: 5288347012147084929
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 5288347012147084929 Time: 0.419447
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148m_nt_v1 Tactic: 5921334924264294896
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 5921334924264294896 Time: 0.0868422
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x64_relu_medium_nn_v1 Tactic: 6645123197870846056
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 6645123197870846056 Time: 0.234232
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x32_relu_small_nn_v0 Tactic: 7144526460361122478
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 7144526460361122478 Time: 0.154629
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148t_nt_v1 Tactic: 7852627285308570038
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 7852627285308570038 Time: 0.118411
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x128_relu_large_nn_v1 Tactic: -9137461792520977713
+[12/10/2021-12:15:23] [V] [TRT] Tactic: -9137461792520977713 Time: 0.437773
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148n_nt_v0 Tactic: -8776506421218919509
+[12/10/2021-12:15:23] [V] [TRT] Tactic: -8776506421218919509 Time: 0.11942
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x128_relu_medium_nn_v0 Tactic: -8262349710178828730
+[12/10/2021-12:15:23] [V] [TRT] Tactic: -8262349710178828730 Time: 0.436517
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x64_relu_large_nn_v0 Tactic: -8133971918129952780
+[12/10/2021-12:15:23] [V] [TRT] Tactic: -8133971918129952780 Time: 0.250957
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x32_relu_large_nn_v1 Tactic: -6092040395344634144
+[12/10/2021-12:15:23] [V] [TRT] Tactic: -6092040395344634144 Time: 0.172402
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x32_relu_medium_nn_v0 Tactic: -4787320710726427159
+[12/10/2021-12:15:23] [V] [TRT] Tactic: -4787320710726427159 Time: 0.171901
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x32_relu_small_nn_v1 Tactic: -3456450830548107839
+[12/10/2021-12:15:23] [V] [TRT] Tactic: -3456450830548107839 Time: 0.140957
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148t_nt_v0 Tactic: -2318106587342035239
+[12/10/2021-12:15:23] [V] [TRT] Tactic: -2318106587342035239 Time: 0.116992
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_mobile_relu_tile148t_nt_v0 Tactic: -1343271414618805657
+[12/10/2021-12:15:23] [V] [TRT] Tactic: -1343271414618805657 Time: 0.0851627
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x64_relu_medium_nn_v0 Tactic: -1218658103698133241
+[12/10/2021-12:15:23] [V] [TRT] Tactic: -1218658103698133241 Time: 0.245814
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x64_relu_small_nn_v0 Tactic: -836875257600482091
+[12/10/2021-12:15:23] [V] [TRT] Tactic: -836875257600482091 Time: 0.236803
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x128_relu_small_nn_v1 Tactic: -410470605513481746
+[12/10/2021-12:15:23] [V] [TRT] Tactic: -410470605513481746 Time: 0.41459
+[12/10/2021-12:15:23] [V] [TRT] Fastest Tactic: -1343271414618805657 Time: 0.0851627
+[12/10/2021-12:15:23] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: CaskConvolution Tactic: -1343271414618805657
+[12/10/2021-12:15:23] [V] [TRT] *************** Autotuning format combination: Float(32768,1,1024,32) -> Float(32768,1,1024,32) ***************
+[12/10/2021-12:15:23] [V] [TRT] --------------- Timing Runner: /net/bottom/Conv + /net/Relu_2 (CudnnConvolution)
+[12/10/2021-12:15:23] [V] [TRT] CudnnConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:23] [V] [TRT] --------------- Timing Runner: /net/bottom/Conv + /net/Relu_2 (CaskConvolution)
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x32_sliced1x4_ldg4_relu_exp_small_nhwc_tn_v1 Tactic: -9153228964338181824
+[12/10/2021-12:15:23] [V] [TRT] Tactic: -9153228964338181824 Time: 0.176107
+[12/10/2021-12:15:23] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_128x64_sliced1x2_ldg4_relu_exp_small_nhwc_tn_v1 Tactic: -7394439838318485025
+[12/10/2021-12:15:23] [V] [TRT] Tactic: -7394439838318485025 Time: 0.219395
+[12/10/2021-12:15:23] [V] [TRT] Fastest Tactic: -9153228964338181824 Time: 0.176107
+[12/10/2021-12:15:23] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: CaskConvolution Tactic: -9153228964338181824
+[12/10/2021-12:15:23] [V] [TRT] =============== Computing costs for 
+[12/10/2021-12:15:23] [V] [TRT] *************** Autotuning format combination: Float(32768,1024,32,1) -> Float(131072,4096,64,1) ***************
+[12/10/2021-12:15:23] [V] [TRT] --------------- Timing Runner: /net/up.1/ConvTranspose + /net/Relu_3 (CudnnDeconvolution)
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 0 Time: 0.461354
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 1 Time: 1.20283
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 3 Time: 8.89459
+[12/10/2021-12:15:23] [V] [TRT] Fastest Tactic: 0 Time: 0.461354
+[12/10/2021-12:15:23] [V] [TRT] --------------- Timing Runner: /net/up.1/ConvTranspose + /net/Relu_3 (GemmDeconvolution)
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 0 Time: 0.302018
+[12/10/2021-12:15:23] [V] [TRT] Fastest Tactic: 0 Time: 0.302018
+[12/10/2021-12:15:23] [V] [TRT] --------------- Timing Runner: /net/up.1/ConvTranspose + /net/Relu_3 (CaskDeconvolution)
+[12/10/2021-12:15:23] [V] [TRT] CaskDeconvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:23] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: GemmDeconvolution Tactic: 0
+[12/10/2021-12:15:23] [V] [TRT] *************** Autotuning format combination: Float(32768,1,1024,32) -> Float(131072,1,2048,32) ***************
+[12/10/2021-12:15:23] [V] [TRT] --------------- Timing Runner: /net/up.1/ConvTranspose + /net/Relu_3 (CudnnDeconvolution)
+[12/10/2021-12:15:23] [V] [TRT] CudnnDeconvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:23] [V] [TRT] --------------- Timing Runner: /net/up.1/ConvTranspose + /net/Relu_3 (GemmDeconvolution)
+[12/10/2021-12:15:23] [V] [TRT] GemmDeconvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:23] [V] [TRT] --------------- Timing Runner: /net/up.1/ConvTranspose + /net/Relu_3 (CaskDeconvolution)
+[12/10/2021-12:15:23] [V] [TRT] CaskDeconvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:23] [V] [TRT] =============== Computing costs for 
+[12/10/2021-12:15:23] [V] [TRT] *************** Autotuning format combination: Float(262144,4096,64,1) -> Float(65536,4096,64,1) ***************
+[12/10/2021-12:15:23] [V] [TRT] --------------- Timing Runner: /net/dec.1/Conv + /net/Relu_4 (FusedConvActConvolution)
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 524287 Time: 0.967715
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 720895 Time: 1.7311
+[12/10/2021-12:15:23] [V] [TRT] Tactic: 983039 Time: 1.79795
+[12/10/2021-12:15:24] [V] [TRT] Tactic: 1048575 Time: 0.91041
+[12/10/2021-12:15:24] [V] [TRT] Tactic: 1703935 Time: 0.916243
+[12/10/2021-12:15:24] [V] [TRT] Tactic: 1769471 Time: 2.09652
+[12/10/2021-12:15:24] [V] [TRT] Tactic: 1966079 Time: 1.62544
+[12/10/2021-12:15:24] [V] [TRT] Tactic: 2031615 Time: 1.69617
+[12/10/2021-12:15:24] [V] [TRT] Tactic: 2228223 Time: 0.984577
+[12/10/2021-12:15:24] [V] [TRT] Tactic: 2424831 Time: 1.11316
+[12/10/2021-12:15:24] [V] [TRT] Tactic: 2621439 Time: 1.0647
+[12/10/2021-12:15:24] [V] [TRT] Tactic: 2752511 Time: 1.91204
+[12/10/2021-12:15:24] [V] [TRT] Tactic: 2818047 Time: 4.92471
+[12/10/2021-12:15:25] [V] [TRT] Tactic: 2883583 Time: 3.4026
+[12/10/2021-12:15:25] [V] [TRT] Tactic: 3014655 Time: 0.984479
+[12/10/2021-12:15:25] [V] [TRT] Tactic: 3145727 Time: 1.92103
+[12/10/2021-12:15:25] [V] [TRT] Tactic: 3473407 Time: 3.43232
+[12/10/2021-12:15:25] [V] [TRT] Tactic: 3604479 Time: 0.968737
+[12/10/2021-12:15:25] [V] [TRT] Tactic: 3735551 Time: 3.16008
+[12/10/2021-12:15:25] [V] [TRT] Tactic: 4390911 Time: 1.89321
+[12/10/2021-12:15:25] [V] [TRT] Tactic: 5046271 Time: 0.988288
+[12/10/2021-12:15:26] [V] [TRT] Tactic: 5963775 Time: 1.77044
+[12/10/2021-12:15:26] [V] [TRT] Tactic: 6160383 Time: 0.950996
+[12/10/2021-12:15:26] [V] [TRT] Tactic: 6488063 Time: 1.09079
+[12/10/2021-12:15:26] [V] [TRT] Tactic: 6881279 Time: 1.82538
+[12/10/2021-12:15:26] [V] [TRT] Tactic: 7274495 Time: 2.26227
+[12/10/2021-12:15:26] [V] [TRT] Tactic: 7864319 Time: 1.17707
+[12/10/2021-12:15:26] [V] [TRT] Tactic: 7995391 Time: 1.70969
+[12/10/2021-12:15:26] [V] [TRT] Tactic: 8585215 Time: 0.954141
+[12/10/2021-12:15:26] [V] [TRT] Tactic: 8847359 Time: 1.24021
+[12/10/2021-12:15:26] [V] [TRT] Tactic: 8978431 Time: 1.74695
+[12/10/2021-12:15:26] [V] [TRT] Tactic: 9043967 Time: 1.10154
+[12/10/2021-12:15:27] [V] [TRT] Tactic: 9175039 Time: 0.969564
+[12/10/2021-12:15:27] [V] [TRT] Tactic: 9502719 Time: 1.94539
+[12/10/2021-12:15:27] [V] [TRT] Tactic: 9830399 Time: 3.48108
+[12/10/2021-12:15:27] [V] [TRT] Tactic: 9961471 Time: 1.09313
+[12/10/2021-12:15:27] [V] [TRT] Tactic: 10027007 Time: 0.953926
+[12/10/2021-12:15:27] [V] [TRT] Tactic: 10092543 Time: 1.89055
+[12/10/2021-12:15:27] [V] [TRT] Tactic: 10289151 Time: 1.62664
+[12/10/2021-12:15:27] [V] [TRT] Tactic: 10485759 Time: 0.985033
+[12/10/2021-12:15:27] [V] [TRT] Tactic: 10682367 Time: 1.08143
+[12/10/2021-12:15:27] [V] [TRT] Tactic: 10813439 Time: 1.71797
+[12/10/2021-12:15:27] [V] [TRT] Fastest Tactic: 1048575 Time: 0.91041
+[12/10/2021-12:15:27] [V] [TRT] --------------- Timing Runner: /net/dec.1/Conv + /net/Relu_4 (CudaDepthwiseConvolution)
+[12/10/2021-12:15:27] [V] [TRT] CudaDepthwiseConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:27] [V] [TRT] --------------- Timing Runner: /net/dec.1/Conv + /net/Relu_4 (CudnnConvolution)
+[12/10/2021-12:15:28] [V] [TRT] Tactic: 0 Time: 5.1436
+[12/10/2021-12:15:28] [V] [TRT] Tactic: 1 Time: 1.10074
+[12/10/2021-12:15:28] [V] [TRT] Tactic: 2 Time: 5.32975
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 4 Time: 40.0225
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 5 Time: 6.4323
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 6 Time: 0.63696
+[12/10/2021-12:15:29] [V] [TRT] Fastest Tactic: 6 Time: 0.63696
+[12/10/2021-12:15:29] [V] [TRT] --------------- Timing Runner: /net/dec.1/Conv + /net/Relu_4 (CaskConvolution)
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x32_relu_medium_nn_v1 Tactic: 1062367460111450758
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 1062367460111450758 Time: 1.01536
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x32_relu_large_nn_v0 Tactic: 1754984623894446479
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 1754984623894446479 Time: 1.10725
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x128_relu_large_nn_v0 Tactic: 3611739942397549984
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 3611739942397549984 Time: 3.18146
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148n_nt_v1 Tactic: 3827454225649558724
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 3827454225649558724 Time: 0.765137
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x64_relu_large_nn_v1 Tactic: 4337000649858996379
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 4337000649858996379 Time: 1.61106
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x128_relu_medium_nn_v1 Tactic: 4501471010995462441
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 4501471010995462441 Time: 3.1533
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x64_relu_small_nn_v1 Tactic: 5137655947464784826
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 5137655947464784826 Time: 1.55432
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x128_relu_small_nn_v0 Tactic: 5288347012147084929
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 5288347012147084929 Time: 3.12283
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148m_nt_v1 Tactic: 5921334924264294896
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 5921334924264294896 Time: 0.54123
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x64_relu_medium_nn_v1 Tactic: 6645123197870846056
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 6645123197870846056 Time: 1.59154
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x32_relu_small_nn_v0 Tactic: 7144526460361122478
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 7144526460361122478 Time: 1.01346
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148t_nt_v1 Tactic: 7852627285308570038
+[12/10/2021-12:15:29] [V] [TRT] Tactic: 7852627285308570038 Time: 0.787259
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x128_relu_large_nn_v1 Tactic: -9137461792520977713
+[12/10/2021-12:15:29] [V] [TRT] Tactic: -9137461792520977713 Time: 3.20589
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148n_nt_v0 Tactic: -8776506421218919509
+[12/10/2021-12:15:29] [V] [TRT] Tactic: -8776506421218919509 Time: 0.774993
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x128_relu_medium_nn_v0 Tactic: -8262349710178828730
+[12/10/2021-12:15:29] [V] [TRT] Tactic: -8262349710178828730 Time: 3.15729
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x64_relu_large_nn_v0 Tactic: -8133971918129952780
+[12/10/2021-12:15:29] [V] [TRT] Tactic: -8133971918129952780 Time: 1.70774
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x32_relu_large_nn_v1 Tactic: -6092040395344634144
+[12/10/2021-12:15:29] [V] [TRT] Tactic: -6092040395344634144 Time: 1.06568
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x32_relu_medium_nn_v0 Tactic: -4787320710726427159
+[12/10/2021-12:15:29] [V] [TRT] Tactic: -4787320710726427159 Time: 1.10465
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x32_relu_small_nn_v1 Tactic: -3456450830548107839
+[12/10/2021-12:15:29] [V] [TRT] Tactic: -3456450830548107839 Time: 0.919395
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148t_nt_v0 Tactic: -2318106587342035239
+[12/10/2021-12:15:29] [V] [TRT] Tactic: -2318106587342035239 Time: 0.782142
+[12/10/2021-12:15:29] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_mobile_relu_tile148t_nt_v0 Tactic: -1343271414618805657
+[12/10/2021-12:15:30] [V] [TRT] Tactic: -1343271414618805657 Time: 0.51317
+[12/10/2021-12:15:30] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x64_relu_medium_nn_v0 Tactic: -1218658103698133241
+[12/10/2021-12:15:30] [V] [TRT] Tactic: -1218658103698133241 Time: 1.70559
+[12/10/2021-12:15:30] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x64_relu_small_nn_v0 Tactic: -836875257600482091
+[12/10/2021-12:15:30] [V] [TRT] Tactic: -836875257600482091 Time: 1.66137
+[12/10/2021-12:15:30] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x128_relu_small_nn_v1 Tactic: -410470605513481746
+[12/10/2021-12:15:30] [V] [TRT] Tactic: -410470605513481746 Time: 3.06333
+[12/10/2021-12:15:30] [V] [TRT] Fastest Tactic: -1343271414618805657 Time: 0.51317
+[12/10/2021-12:15:30] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: CaskConvolution Tactic: -1343271414618805657
+[12/10/2021-12:15:30] [V] [TRT] *************** Autotuning format combination: Float(262144,1,4096,64) -> Float(65536,1,1024,16) ***************
+[12/10/2021-12:15:30] [V] [TRT] --------------- Timing Runner: /net/dec.1/Conv + /net/Relu_4 (CudnnConvolution)
+[12/10/2021-12:15:30] [V] [TRT] CudnnConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:30] [V] [TRT] --------------- Timing Runner: /net/dec.1/Conv + /net/Relu_4 (CaskConvolution)
+[12/10/2021-12:15:30] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x32_sliced1x4_ldg4_relu_exp_small_nhwc_tn_v1 Tactic: -9153228964338181824
+[12/10/2021-12:15:30] [V] [TRT] Tactic: -9153228964338181824 Time: 1.08921
+[12/10/2021-12:15:30] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_128x64_sliced1x2_ldg4_relu_exp_small_nhwc_tn_v1 Tactic: -7394439838318485025
+[12/10/2021-12:15:30] [V] [TRT] Tactic: -7394439838318485025 Time: 1.53965
+[12/10/2021-12:15:30] [V] [TRT] Fastest Tactic: -9153228964338181824 Time: 1.08921
+[12/10/2021-12:15:30] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: CaskConvolution Tactic: -9153228964338181824
+[12/10/2021-12:15:30] [V] [TRT] =============== Computing costs for 
+[12/10/2021-12:15:30] [V] [TRT] *************** Autotuning format combination: Float(65536,4096,64,1) -> Float(262144,16384,128,1) ***************
+[12/10/2021-12:15:30] [V] [TRT] --------------- Timing Runner: /net/up.0/ConvTranspose + /net/Relu_5 (CudnnDeconvolution)
+[12/10/2021-12:15:30] [V] [TRT] Tactic: 0 Time: 0.828516
+[12/10/2021-12:15:30] [V] [TRT] Tactic: 1 Time: 2.51368
+[12/10/2021-12:15:30] [V] [TRT] Tactic: 3 Time: 11.0285
+[12/10/2021-12:15:30] [V] [TRT] Fastest Tactic: 0 Time: 0.828516
+[12/10/2021-12:15:30] [V] [TRT] --------------- Timing Runner: /net/up.0/ConvTranspose + /net/Relu_5 (GemmDeconvolution)
+[12/10/2021-12:15:30] [V] [TRT] Tactic: 0 Time: 0.559362
+[12/10/2021-12:15:30] [V] [TRT] Fastest Tactic: 0 Time: 0.559362
+[12/10/2021-12:15:30] [V] [TRT] --------------- Timing Runner: /net/up.0/ConvTranspose + /net/Relu_5 (CaskDeconvolution)
+[12/10/2021-12:15:30] [V] [TRT] CaskDeconvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:30] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: GemmDeconvolution Tactic: 0
+[12/10/2021-12:15:30] [V] [TRT] *************** Autotuning format combination: Float(65536,1,1024,16) -> Float(262144,1,2048,16) ***************
+[12/10/2021-12:15:30] [V] [TRT] --------------- Timing Runner: /net/up.0/ConvTranspose + /net/Relu_5 (CudnnDeconvolution)
+[12/10/2021-12:15:30] [V] [TRT] CudnnDeconvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:30] [V] [TRT] --------------- Timing Runner: /net/up.0/ConvTranspose + /net/Relu_5 (GemmDeconvolution)
+[12/10/2021-12:15:30] [V] [TRT] GemmDeconvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:30] [V] [TRT] --------------- Timing Runner: /net/up.0/ConvTranspose + /net/Relu_5 (CaskDeconvolution)
+[12/10/2021-12:15:30] [V] [TRT] CaskDeconvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:30] [V] [TRT] =============== Computing costs for 
+[12/10/2021-12:15:30] [V] [TRT] *************** Autotuning format combination: Float(524288,16384,128,1) -> Float(262144,16384,128,1) ***************
+[12/10/2021-12:15:30] [V] [TRT] --------------- Timing Runner: /net/dec.0/Conv + /net/Relu_6 (FusedConvActConvolution)
+[12/10/2021-12:15:30] [V] [TRT] Tactic: 524287 Time: 1.89068
+[12/10/2021-12:15:30] [V] [TRT] Tactic: 720895 Time: 3.75421
+[12/10/2021-12:15:31] [V] [TRT] Tactic: 983039 Time: 3.81452
+[12/10/2021-12:15:31] [V] [TRT] Tactic: 1048575 Time: 1.9577
+[12/10/2021-12:15:31] [V] [TRT] Tactic: 1703935 Time: 1.99359
+[12/10/2021-12:15:31] [V] [TRT] Tactic: 1769471 Time: 4.64977
+[12/10/2021-12:15:31] [V] [TRT] Tactic: 1966079 Time: 3.36263
+[12/10/2021-12:15:31] [V] [TRT] Tactic: 2031615 Time: 3.51128
+[12/10/2021-12:15:32] [V] [TRT] Tactic: 2228223 Time: 2.20987
+[12/10/2021-12:15:32] [V] [TRT] Tactic: 2424831 Time: 2.62273
+[12/10/2021-12:15:32] [V] [TRT] Tactic: 2621439 Time: 2.58941
+[12/10/2021-12:15:32] [V] [TRT] Tactic: 2752511 Time: 3.97569
+[12/10/2021-12:15:33] [V] [TRT] Tactic: 2818047 Time: 10.4165
+[12/10/2021-12:15:33] [V] [TRT] Tactic: 2883583 Time: 7.16878
+[12/10/2021-12:15:33] [V] [TRT] Tactic: 3014655 Time: 2.217
+[12/10/2021-12:15:33] [V] [TRT] Tactic: 3145727 Time: 4.0463
+[12/10/2021-12:15:34] [V] [TRT] Tactic: 3473407 Time: 7.46422
+[12/10/2021-12:15:34] [V] [TRT] Tactic: 3604479 Time: 2.16382
+[12/10/2021-12:15:34] [V] [TRT] Tactic: 3735551 Time: 6.65355
+[12/10/2021-12:15:35] [V] [TRT] Tactic: 4390911 Time: 3.73605
+[12/10/2021-12:15:35] [V] [TRT] Tactic: 5046271 Time: 2.01676
+[12/10/2021-12:15:35] [V] [TRT] Tactic: 5963775 Time: 3.53317
+[12/10/2021-12:15:35] [V] [TRT] Tactic: 6160383 Time: 1.89349
+[12/10/2021-12:15:35] [V] [TRT] Tactic: 6488063 Time: 2.2693
+[12/10/2021-12:15:35] [V] [TRT] Tactic: 6881279 Time: 3.51034
+[12/10/2021-12:15:36] [V] [TRT] Tactic: 7274495 Time: 4.97121
+[12/10/2021-12:15:36] [V] [TRT] Tactic: 7864319 Time: 2.7318
+[12/10/2021-12:15:36] [V] [TRT] Tactic: 7995391 Time: 3.66549
+[12/10/2021-12:15:36] [V] [TRT] Tactic: 8585215 Time: 1.86663
+[12/10/2021-12:15:36] [V] [TRT] Tactic: 8847359 Time: 2.83288
+[12/10/2021-12:15:37] [V] [TRT] Tactic: 8978431 Time: 3.43246
+[12/10/2021-12:15:37] [V] [TRT] Tactic: 9043967 Time: 2.35431
+[12/10/2021-12:15:37] [V] [TRT] Tactic: 9175039 Time: 2.16348
+[12/10/2021-12:15:37] [V] [TRT] Tactic: 9502719 Time: 3.83206
+[12/10/2021-12:15:37] [V] [TRT] Tactic: 9830399 Time: 6.9976
+[12/10/2021-12:15:38] [V] [TRT] Tactic: 9961471 Time: 2.46652
+[12/10/2021-12:15:38] [V] [TRT] Tactic: 10027007 Time: 1.9803
+[12/10/2021-12:15:38] [V] [TRT] Tactic: 10092543 Time: 3.7351
+[12/10/2021-12:15:38] [V] [TRT] Tactic: 10289151 Time: 3.36038
+[12/10/2021-12:15:38] [V] [TRT] Tactic: 10485759 Time: 2.07038
+[12/10/2021-12:15:38] [V] [TRT] Tactic: 10682367 Time: 2.6325
+[12/10/2021-12:15:39] [V] [TRT] Tactic: 10813439 Time: 3.73587
+[12/10/2021-12:15:39] [V] [TRT] Fastest Tactic: 8585215 Time: 1.86663
+[12/10/2021-12:15:39] [V] [TRT] --------------- Timing Runner: /net/dec.0/Conv + /net/Relu_6 (CudaDepthwiseConvolution)
+[12/10/2021-12:15:39] [V] [TRT] CudaDepthwiseConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:39] [V] [TRT] --------------- Timing Runner: /net/dec.0/Conv + /net/Relu_6 (CudnnConvolution)
+[12/10/2021-12:15:39] [V] [TRT] Tactic: 0 Time: 10.7479
+[12/10/2021-12:15:39] [V] [TRT] Tactic: 1 Time: 2.40669
+[12/10/2021-12:15:39] [V] [TRT] Tactic: 2 Time: 10.8698
+[12/10/2021-12:15:41] [V] [TRT] Tactic: 4 Time: 93.8259
+[12/10/2021-12:15:41] [V] [TRT] Tactic: 5 Time: 12.4276
+[12/10/2021-12:15:41] [V] [TRT] Tactic: 6 Time: 1.55965
+[12/10/2021-12:15:41] [V] [TRT] Fastest Tactic: 6 Time: 1.55965
+[12/10/2021-12:15:41] [V] [TRT] --------------- Timing Runner: /net/dec.0/Conv + /net/Relu_6 (CaskConvolution)
+[12/10/2021-12:15:41] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x32_relu_medium_nn_v1 Tactic: 1062367460111450758
+[12/10/2021-12:15:41] [V] [TRT] Tactic: 1062367460111450758 Time: 2.10786
+[12/10/2021-12:15:41] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x32_relu_large_nn_v0 Tactic: 1754984623894446479
+[12/10/2021-12:15:41] [V] [TRT] Tactic: 1754984623894446479 Time: 2.23654
+[12/10/2021-12:15:41] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x128_relu_large_nn_v0 Tactic: 3611739942397549984
+[12/10/2021-12:15:41] [V] [TRT] Tactic: 3611739942397549984 Time: 6.71619
+[12/10/2021-12:15:41] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148n_nt_v1 Tactic: 3827454225649558724
+[12/10/2021-12:15:41] [V] [TRT] Tactic: 3827454225649558724 Time: 1.92671
+[12/10/2021-12:15:41] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x64_relu_large_nn_v1 Tactic: 4337000649858996379
+[12/10/2021-12:15:42] [V] [TRT] Tactic: 4337000649858996379 Time: 3.34822
+[12/10/2021-12:15:42] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x128_relu_medium_nn_v1 Tactic: 4501471010995462441
+[12/10/2021-12:15:42] [V] [TRT] Tactic: 4501471010995462441 Time: 6.59496
+[12/10/2021-12:15:42] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x64_relu_small_nn_v1 Tactic: 5137655947464784826
+[12/10/2021-12:15:42] [V] [TRT] Tactic: 5137655947464784826 Time: 3.26855
+[12/10/2021-12:15:42] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x128_relu_small_nn_v0 Tactic: 5288347012147084929
+[12/10/2021-12:15:42] [V] [TRT] Tactic: 5288347012147084929 Time: 6.59343
+[12/10/2021-12:15:42] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148m_nt_v1 Tactic: 5921334924264294896
+[12/10/2021-12:15:42] [V] [TRT] Tactic: 5921334924264294896 Time: 1.25536
+[12/10/2021-12:15:42] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x64_relu_medium_nn_v1 Tactic: 6645123197870846056
+[12/10/2021-12:15:42] [V] [TRT] Tactic: 6645123197870846056 Time: 3.34732
+[12/10/2021-12:15:42] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x32_relu_small_nn_v0 Tactic: 7144526460361122478
+[12/10/2021-12:15:42] [V] [TRT] Tactic: 7144526460361122478 Time: 2.10071
+[12/10/2021-12:15:42] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148t_nt_v1 Tactic: 7852627285308570038
+[12/10/2021-12:15:42] [V] [TRT] Tactic: 7852627285308570038 Time: 1.92038
+[12/10/2021-12:15:42] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x128_relu_large_nn_v1 Tactic: -9137461792520977713
+[12/10/2021-12:15:42] [V] [TRT] Tactic: -9137461792520977713 Time: 6.65383
+[12/10/2021-12:15:42] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148n_nt_v0 Tactic: -8776506421218919509
+[12/10/2021-12:15:42] [V] [TRT] Tactic: -8776506421218919509 Time: 1.96936
+[12/10/2021-12:15:42] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x128_relu_medium_nn_v0 Tactic: -8262349710178828730
+[12/10/2021-12:15:42] [V] [TRT] Tactic: -8262349710178828730 Time: 6.69932
+[12/10/2021-12:15:43] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x64_relu_large_nn_v0 Tactic: -8133971918129952780
+[12/10/2021-12:15:43] [V] [TRT] Tactic: -8133971918129952780 Time: 3.53926
+[12/10/2021-12:15:43] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x32_relu_large_nn_v1 Tactic: -6092040395344634144
+[12/10/2021-12:15:43] [V] [TRT] Tactic: -6092040395344634144 Time: 2.17362
+[12/10/2021-12:15:43] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x32_relu_medium_nn_v0 Tactic: -4787320710726427159
+[12/10/2021-12:15:43] [V] [TRT] Tactic: -4787320710726427159 Time: 2.22085
+[12/10/2021-12:15:43] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x32_relu_small_nn_v1 Tactic: -3456450830548107839
+[12/10/2021-12:15:43] [V] [TRT] Tactic: -3456450830548107839 Time: 1.9493
+[12/10/2021-12:15:43] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_relu_tile148t_nt_v0 Tactic: -2318106587342035239
+[12/10/2021-12:15:43] [V] [TRT] Tactic: -2318106587342035239 Time: 1.9391
+[12/10/2021-12:15:43] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_mobile_relu_tile148t_nt_v0 Tactic: -1343271414618805657
+[12/10/2021-12:15:43] [V] [TRT] Tactic: -1343271414618805657 Time: 1.22982
+[12/10/2021-12:15:43] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x64_relu_medium_nn_v0 Tactic: -1218658103698133241
+[12/10/2021-12:15:43] [V] [TRT] Tactic: -1218658103698133241 Time: 3.57307
+[12/10/2021-12:15:43] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x64_relu_small_nn_v0 Tactic: -836875257600482091
+[12/10/2021-12:15:43] [V] [TRT] Tactic: -836875257600482091 Time: 3.41195
+[12/10/2021-12:15:43] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x128_relu_small_nn_v1 Tactic: -410470605513481746
+[12/10/2021-12:15:43] [V] [TRT] Tactic: -410470605513481746 Time: 6.42721
+[12/10/2021-12:15:43] [V] [TRT] Fastest Tactic: -1343271414618805657 Time: 1.22982
+[12/10/2021-12:15:43] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: CaskConvolution Tactic: -1343271414618805657
+[12/10/2021-12:15:43] [V] [TRT] *************** Autotuning format combination: Float(524288,1,4096,32) -> Float(262144,1,2048,16) ***************
+[12/10/2021-12:15:43] [V] [TRT] --------------- Timing Runner: /net/dec.0/Conv + /net/Relu_6 (CudnnConvolution)
+[12/10/2021-12:15:43] [V] [TRT] CudnnConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:43] [V] [TRT] --------------- Timing Runner: /net/dec.0/Conv + /net/Relu_6 (CaskConvolution)
+[12/10/2021-12:15:43] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x32_sliced1x4_ldg4_relu_exp_small_nhwc_tn_v1 Tactic: -9153228964338181824
+[12/10/2021-12:15:43] [V] [TRT] Tactic: -9153228964338181824 Time: 2.71852
+[12/10/2021-12:15:43] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_128x64_sliced1x2_ldg4_relu_exp_small_nhwc_tn_v1 Tactic: -7394439838318485025
+[12/10/2021-12:15:43] [V] [TRT] Tactic: -7394439838318485025 Time: 3.40273
+[12/10/2021-12:15:43] [V] [TRT] Fastest Tactic: -9153228964338181824 Time: 2.71852
+[12/10/2021-12:15:43] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: CaskConvolution Tactic: -9153228964338181824
+[12/10/2021-12:15:43] [V] [TRT] =============== Computing costs for 
+[12/10/2021-12:15:43] [V] [TRT] *************** Autotuning format combination: Float(262144,16384,128,1) -> Float(16384,16384,128,1) ***************
+[12/10/2021-12:15:43] [V] [TRT] --------------- Timing Runner: /net/out/Conv (FusedConvActConvolution)
+[12/10/2021-12:15:43] [V] [TRT] Tactic: 589823 Time: 0.333476
+[12/10/2021-12:15:43] [V] [TRT] Tactic: 786431 Time: 0.670007
+[12/10/2021-12:15:43] [V] [TRT] Tactic: 1310719 Time: 0.636146
+[12/10/2021-12:15:43] [V] [TRT] Tactic: 1638399 Time: 0.81642
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 1835007 Time: 0.538014
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 3997695 Time: 0.771686
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 4194303 Time: 0.668535
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 4325375 Time: 0.569153
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 4521983 Time: 0.372331
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 4587519 Time: 0.772246
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 4915199 Time: 0.748021
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 4980735 Time: 0.491946
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 5439487 Time: 0.745345
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 5767167 Time: 1.15035
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 6750207 Time: 0.644186
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 6946815 Time: 0.708444
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 7143423 Time: 0.59043
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 7602175 Time: 0.6111
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 7798783 Time: 0.671218
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 8191999 Time: 0.563275
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 8257535 Time: 0.69763
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 8323071 Time: 0.527891
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 8650751 Time: 0.615859
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 9568255 Time: 0.751094
+[12/10/2021-12:15:44] [V] [TRT] Tactic: 9895935 Time: 0.66446
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 10354687 Time: 0.828359
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 10551295 Time: 0.41293
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 10944511 Time: 0.491309
+[12/10/2021-12:15:45] [V] [TRT] Fastest Tactic: 589823 Time: 0.333476
+[12/10/2021-12:15:45] [V] [TRT] --------------- Timing Runner: /net/out/Conv (CudaDepthwiseConvolution)
+[12/10/2021-12:15:45] [V] [TRT] CudaDepthwiseConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:45] [V] [TRT] --------------- Timing Runner: /net/out/Conv (CudnnConvolution)
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 0 Time: 0.214642
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 1 Time: 0.214264
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 2 Time: 0.21515
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 4 Time: 3.60339
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 5 Time: 0.635749
+[12/10/2021-12:15:45] [V] [TRT] Fastest Tactic: 1 Time: 0.214264
+[12/10/2021-12:15:45] [V] [TRT] --------------- Timing Runner: /net/out/Conv (CublasConvolution)
+[12/10/2021-12:15:45] [V] [TRT] CublasConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:45] [V] [TRT] --------------- Timing Runner: /net/out/Conv (CaskConvolution)
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x32_relu_medium_nn_v1 Tactic: 1062367460111450758
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 1062367460111450758 Time: 0.342539
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x32_relu_interior_nn_v0 Tactic: 1698681053543049347
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 1698681053543049347 Time: 0.292454
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x128_relu_medium_nn_v1 Tactic: 4501471010995462441
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 4501471010995462441 Time: 1.04202
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x64_relu_small_nn_v1 Tactic: 5137655947464784826
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 5137655947464784826 Time: 0.511426
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x128_relu_small_nn_v0 Tactic: 5288347012147084929
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 5288347012147084929 Time: 1.08113
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x128_relu_interior_nn_v1 Tactic: 5326823351883942011
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 5326823351883942011 Time: 1.01246
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x64_relu_interior_nn_v0 Tactic: 5500448035057547314
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 5500448035057547314 Time: 0.53459
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x64_relu_medium_nn_v1 Tactic: 6645123197870846056
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 6645123197870846056 Time: 0.521035
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x32_relu_small_nn_v0 Tactic: 7144526460361122478
+[12/10/2021-12:15:45] [V] [TRT] Tactic: 7144526460361122478 Time: 0.328678
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x128_relu_medium_nn_v0 Tactic: -8262349710178828730
+[12/10/2021-12:15:45] [V] [TRT] Tactic: -8262349710178828730 Time: 1.06231
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x32_relu_interior_nn_v1 Tactic: -6576203419454146580
+[12/10/2021-12:15:45] [V] [TRT] Tactic: -6576203419454146580 Time: 0.323392
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x32_relu_medium_nn_v0 Tactic: -4787320710726427159
+[12/10/2021-12:15:45] [V] [TRT] Tactic: -4787320710726427159 Time: 0.335456
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x32_relu_small_nn_v1 Tactic: -3456450830548107839
+[12/10/2021-12:15:45] [V] [TRT] Tactic: -3456450830548107839 Time: 0.325671
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x64_relu_medium_nn_v0 Tactic: -1218658103698133241
+[12/10/2021-12:15:45] [V] [TRT] Tactic: -1218658103698133241 Time: 0.553209
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x64_relu_small_nn_v0 Tactic: -836875257600482091
+[12/10/2021-12:15:45] [V] [TRT] Tactic: -836875257600482091 Time: 0.544245
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x128_relu_small_nn_v1 Tactic: -410470605513481746
+[12/10/2021-12:15:45] [V] [TRT] Tactic: -410470605513481746 Time: 1.00208
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x128_relu_interior_nn_v0 Tactic: -377491875521947884
+[12/10/2021-12:15:45] [V] [TRT] Tactic: -377491875521947884 Time: 1.03247
+[12/10/2021-12:15:45] [V] [TRT] /net/out/Conv Set Tactic Name: maxwell_scudnn_128x64_relu_interior_nn_v1 Tactic: -37215280111360163
+[12/10/2021-12:15:45] [V] [TRT] Tactic: -37215280111360163 Time: 0.506341
+[12/10/2021-12:15:45] [V] [TRT] Fastest Tactic: 1698681053543049347 Time: 0.292454
+[12/10/2021-12:15:45] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: CudnnConvolution Tactic: 1
+[12/10/2021-12:15:45] [V] [TRT] *************** Autotuning format combination: Float(262144,1,2048,16) -> Float(16384,1,128,1) ***************
+[12/10/2021-12:15:45] [V] [TRT] --------------- Timing Runner: /net/out/Conv (CudnnConvolution)
+[12/10/2021-12:15:45] [V] [TRT] CudnnConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:45] [V] [TRT] --------------- Timing Runner: /net/out/Conv (CublasConvolution)
+[12/10/2021-12:15:45] [V] [TRT] CublasConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:45] [V] [TRT] --------------- Timing Runner: /net/out/Conv (CaskConvolution)
+[12/10/2021-12:15:45] [V] [TRT] CaskConvolution has no valid tactics for this config, skipping
+[12/10/2021-12:15:45] [V] [TRT] =============== Computing costs for 
+[12/10/2021-12:15:45] [V] [TRT] *************** Autotuning format combination: Float(16384,16384,128,1) -> Float(16384,16384,128,1) ***************
+[12/10/2021-12:15:45] [V] [TRT] --------------- Timing Runner: PWN(/Sigmoid) (PointWiseV2)
+[12/10/2021-12:15:46] [V] [TRT] Tactic: 0 Time: 0.225918
+[12/10/2021-12:15:47] [V] [TRT] Tactic: 1 Time: 0.174375
+[12/10/2021-12:15:47] [V] [TRT] Tactic: 2 Time: 0.16209
+[12/10/2021-12:15:48] [V] [TRT] Tactic: 3 Time: 0.136055
+[12/10/2021-12:15:49] [V] [TRT] Tactic: 4 Time: 0.123223
+[12/10/2021-12:15:50] [V] [TRT] Tactic: 5 Time: 0.131563
+[12/10/2021-12:15:51] [V] [TRT] Tactic: 6 Time: 0.136308
+[12/10/2021-12:15:52] [V] [TRT] Tactic: 7 Time: 0.110579
+[12/10/2021-12:15:52] [V] [TRT] Tactic: 8 Time: 0.106055
+[12/10/2021-12:15:53] [V] [TRT] Tactic: 9 Time: 0.110625
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 28 Time: 0.226016
+[12/10/2021-12:15:54] [V] [TRT] Fastest Tactic: 8 Time: 0.106055
+[12/10/2021-12:15:54] [V] [TRT] --------------- Timing Runner: PWN(/Sigmoid) (PointWise)
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 128 Time: 0.329857
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 256 Time: 0.329967
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 512 Time: 0.331732
+[12/10/2021-12:15:54] [V] [TRT] Tactic: -32 Time: 0.457103
+[12/10/2021-12:15:54] [V] [TRT] Tactic: -64 Time: 0.355736
+[12/10/2021-12:15:54] [V] [TRT] Tactic: -128 Time: 0.355853
+[12/10/2021-12:15:54] [V] [TRT] Fastest Tactic: 128 Time: 0.329857
+[12/10/2021-12:15:54] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: PointWiseV2 Tactic: 8
+[12/10/2021-12:15:54] [V] [TRT] *************** Autotuning format combination: Float(16384,1,128,1) -> Float(16384,1,128,1) ***************
+[12/10/2021-12:15:54] [V] [TRT] --------------- Timing Runner: PWN(/Sigmoid) (PointWiseV2)
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 0 Time: 0.226048
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 1 Time: 0.174635
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 2 Time: 0.161816
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 3 Time: 0.136028
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 4 Time: 0.123327
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 5 Time: 0.128366
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 6 Time: 0.136276
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 7 Time: 0.110514
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 8 Time: 0.107468
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 9 Time: 0.110638
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 28 Time: 0.226042
+[12/10/2021-12:15:54] [V] [TRT] Fastest Tactic: 8 Time: 0.107468
+[12/10/2021-12:15:54] [V] [TRT] --------------- Timing Runner: PWN(/Sigmoid) (PointWise)
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 128 Time: 0.329928
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 256 Time: 0.329857
+[12/10/2021-12:15:54] [V] [TRT] Tactic: 512 Time: 0.33
+[12/10/2021-12:15:54] [V] [TRT] Tactic: -32 Time: 0.458763
+[12/10/2021-12:15:54] [V] [TRT] Tactic: -64 Time: 0.355807
+[12/10/2021-12:15:54] [V] [TRT] Tactic: -128 Time: 0.355664
+[12/10/2021-12:15:54] [V] [TRT] Fastest Tactic: 256 Time: 0.329857
+[12/10/2021-12:15:54] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: PointWiseV2 Tactic: 8
+[12/10/2021-12:15:54] [V] [TRT] *************** Autotuning format combination: Float(16384,16384:32,128,1) -> Float(16384,16384:32,128,1) ***************
+[12/10/2021-12:15:54] [V] [TRT] --------------- Timing Runner: PWN(/Sigmoid) (PointWiseV2)
+[12/10/2021-12:15:55] [V] [TRT] Tactic: 24 Time: 4.09889
+[12/10/2021-12:15:56] [V] [TRT] Tactic: 25 Time: 2.92792
+[12/10/2021-12:15:57] [V] [TRT] Tactic: 26 Time: 2.615
+[12/10/2021-12:15:58] [V] [TRT] Tactic: 27 Time: 2.49094
+[12/10/2021-12:15:59] [V] [TRT] Tactic: 31 Time: 4.05019
+[12/10/2021-12:15:59] [V] [TRT] Fastest Tactic: 27 Time: 2.49094
+[12/10/2021-12:15:59] [V] [TRT] --------------- Timing Runner: PWN(/Sigmoid) (PointWise)
+[12/10/2021-12:15:59] [V] [TRT] Tactic: 128 Time: 9.49994
+[12/10/2021-12:15:59] [V] [TRT] Tactic: 256 Time: 9.53588
+[12/10/2021-12:15:59] [V] [TRT] Tactic: 512 Time: 9.61385
+[12/10/2021-12:16:00] [V] [TRT] Tactic: -32 Time: 9.37438
+[12/10/2021-12:16:00] [V] [TRT] Tactic: -64 Time: 5.88354
+[12/10/2021-12:16:00] [V] [TRT] Tactic: -128 Time: 4.77342
+[12/10/2021-12:16:00] [V] [TRT] Fastest Tactic: -128 Time: 4.77342
+[12/10/2021-12:16:00] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: PointWiseV2 Tactic: 27
+[12/10/2021-12:16:00] [V] [TRT] =============== Computing costs for 
+[12/10/2021-12:16:00] [V] [TRT] *************** Autotuning format combination: Float(16384,16384,128,1) -> Float(25,25,5,1) ***************
+[12/10/2021-12:16:00] [V] [TRT] --------------- Timing Runner: /AveragePool (TiledPooling)
+[12/10/2021-12:16:00] [V] [TRT] TiledPooling has no valid tactics for this config, skipping
+[12/10/2021-12:16:00] [V] [TRT] --------------- Timing Runner: /AveragePool (CudnnPooling)
+[12/10/2021-12:16:00] [V] [TRT] Tactic: -1 Time: 0.0759504
+[12/10/2021-12:16:00] [V] [TRT] Fastest Tactic: -1 Time: 0.0759504
+[12/10/2021-12:16:00] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: CudnnPooling Tactic: -1
+[12/10/2021-12:16:00] [V] [TRT] =============== Computing costs for 
+[12/10/2021-12:16:00] [V] [TRT] *************** Autotuning format combination: Float(25,25,5,1) -> Float(1) ***************
+[12/10/2021-12:16:00] [V] [TRT] --------------- Timing Runner: /ReduceMax (Reduce)
+[12/10/2021-12:16:00] [V] [TRT] Tactic: 1 Time: 0.0204166
+[12/10/2021-12:16:00] [V] [TRT] Tactic: 3 Time: 0.025306
+[12/10/2021-12:16:00] [V] [TRT] Tactic: 4 Time: 0.0559179
+[12/10/2021-12:16:00] [V] [TRT] Tactic: 7 Time: 0.0536067
+[12/10/2021-12:16:00] [V] [TRT] Tactic: 8 Time: 0.0675325
+[12/10/2021-12:16:00] [V] [TRT] Fastest Tactic: 1 Time: 0.0204166
+[12/10/2021-12:16:00] [V] [TRT] >>>>>>>>>>>>>>> Chose Runner Type: Reduce Tactic: 1
+[12/10/2021-12:16:00] [V] [TRT] Formats and tactics selection completed in 48.8573 seconds.
+[12/10/2021-12:16:00] [V] [TRT] After reformat layers: 17 layers
+[12/10/2021-12:16:00] [V] [TRT] Pre-optimized block assignment.
+[12/10/2021-12:16:00] [V] [TRT] Block size 1048576
+[12/10/2021-12:16:00] [V] [TRT] Block size 262144
+[12/10/2021-12:16:00] [V] [TRT] Block size 524288
+[12/10/2021-12:16:00] [V] [TRT] Block size 131072
+[12/10/2021-12:16:00] [V] [TRT] Block size 131072
+[12/10/2021-12:16:00] [V] [TRT] Block size 524288
+[12/10/2021-12:16:00] [V] [TRT] Block size 1048576
+[12/10/2021-12:16:00] [V] [TRT] Block size 262144
+[12/10/2021-12:16:00] [V] [TRT] Block size 1048576
+[12/10/2021-12:16:00] [V] [TRT] Block size 2097152
+[12/10/2021-12:16:00] [V] [TRT] Block size 1048576
+[12/10/2021-12:16:00] [V] [TRT] Block size 65536
+[12/10/2021-12:16:00] [V] [TRT] Block size 512
+[12/10/2021-12:16:00] [V] [TRT] Block size 1073741824
+[12/10/2021-12:16:00] [V] [TRT] Total Activation Memory: 1081934336
+[12/10/2021-12:16:00] [I] [TRT] Detected 1 inputs and 2 output network tensors.
+[12/10/2021-12:16:00] [V] [TRT] /net/enc.0/Conv + /net/Relu Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_mobile_relu_tile148t_nt_v0 Tactic: -1343271414618805657
+[12/10/2021-12:16:00] [V] [TRT] /net/enc.1/Conv + /net/Relu_1 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_mobile_relu_tile148t_nt_v0 Tactic: -1343271414618805657
+[12/10/2021-12:16:00] [V] [TRT] /net/bottom/Conv + /net/Relu_2 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_mobile_relu_tile148t_nt_v0 Tactic: -1343271414618805657
+[12/10/2021-12:16:00] [V] [TRT] /net/dec.1/Conv + /net/Relu_4 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_mobile_relu_tile148t_nt_v0 Tactic: -1343271414618805657
+[12/10/2021-12:16:00] [V] [TRT] /net/dec.0/Conv + /net/Relu_6 Set Tactic Name: maxwell_scudnn_winograd_128x128_ldg1_ldg4_mobile_relu_tile148t_nt_v0 Tactic: -1343271414618805657
+[12/10/2021-12:16:00] [V] [TRT] Layer: /net/enc.0/Conv + /net/Relu Host Persistent: 512 Device Persistent: 40448 Scratch Memory: 0
+[12/10/2021-12:16:00] [V] [TRT] Layer: /net/pool/MaxPool Host Persistent: 0 Device Persistent: 0 Scratch Memory: 0
+[12/10/2021-12:16:00] [V] [TRT] Layer: /net/enc.1/Conv + /net/Relu_1 Host Persistent: 512 Device Persistent: 51712 Scratch Memory: 0
+[12/10/2021-12:16:00] [V] [TRT] Layer: /net/pool_1/MaxPool Host Persistent: 0 Device Persistent: 0 Scratch Memory: 0
+[12/10/2021-12:16:00] [V] [TRT] Layer: /net/bottom/Conv + /net/Relu_2 Host Persistent: 512 Device Persistent: 102912 Scratch Memory: 0
+[12/10/2021-12:16:00] [V] [TRT] Layer: /net/up.1/ConvTranspose + /net/Relu_3 Host Persistent: 0 Device Persistent: 0 Scratch Memory: 655360
+[12/10/2021-12:16:00] [V] [TRT] Layer: /net/Relu_3_output_0 copy Host Persistent: 0 Device Persistent: 0 Scratch Memory: 0
+[12/10/2021-12:16:00] [V] [TRT] Layer: /net/Relu_1_output_0 copy Host Persistent: 0 Device Persistent: 0 Scratch Memory: 0
+[12/10/2021-12:16:00] [V] [TRT] Layer: /net/dec.1/Conv + /net/Relu_4 Host Persistent: 512 Device Persistent: 168448 Scratch Memory: 0
+[12/10/2021-12:16:00] [V] [TRT] Layer: /net/up.0/ConvTranspose + /net/Relu_5 Host Persistent: 0 Device Persistent: 0 Scratch Memory: 1310720
+[12/10/2021-12:16:00] [V] [TRT] Layer: /net/Relu_5_output_0 copy Host Persistent: 0 Device Persistent: 0 Scratch Memory: 0
+[12/10/2021-12:16:00] [V] [TRT] Layer: /net/Relu_output_0 copy Host Persistent: 0 Device Persistent: 0 Scratch Memory: 0
+[12/10/2021-12:16:00] [V] [TRT] Layer: /net/dec.0/Conv + /net/Relu_6 Host Persistent: 512 Device Persistent: 84480 Scratch Memory: 0
+[12/10/2021-12:16:00] [V] [TRT] Layer: /net/out/Conv Host Persistent: 32 Device Persistent: 0 Scratch Memory: 0
+[12/10/2021-12:16:00] [V] [TRT] Layer: PWN(/Sigmoid) Host Persistent: 244 Device Persistent: 0 Scratch Memory: 0
+[12/10/2021-12:16:00] [V] [TRT] Layer: /AveragePool Host Persistent: 48 Device Persistent: 0 Scratch Memory: 0
+[12/10/2021-12:16:00] [V] [TRT] Layer: /ReduceMax Host Persistent: 0 Device Persistent: 0 Scratch Memory: 0
+[12/10/2021-12:16:00] [I] [TRT] Total Host Persistent Memory: 2896
+[12/10/2021-12:16:00] [I] [TRT] Total Device Persistent Memory: 448000
+[12/10/2021-12:16:00] [I] [TRT] Total Scratch Memory: 1310720
+[12/10/2021-12:16:00] [I] [TRT] [MemUsageStats] Peak memory usage of TRT CPU/GPU memory allocators: CPU 0 MiB, GPU 282 MiB
+[12/10/2021-12:16:00] [I] [TRT] [BlockAssignment] Algorithm ShiftNTopDown took 0.561718ms to assign 5 blocks to 15 nodes requiring 4849664 bytes.
+[12/10/2021-12:16:00] [V] [TRT] Optimized block assignment.
+[12/10/2021-12:16:00] [V] [TRT] Block size 2097152
+[12/10/2021-12:16:00] [V] [TRT] Block size 1048576
+[12/10/2021-12:16:00] [V] [TRT] Block size 1048576
+[12/10/2021-12:16:00] [V] [TRT] Block size 524288
+[12/10/2021-12:16:00] [V] [TRT] Block size 131072
+[12/10/2021-12:16:00] [I] [TRT] Total Activation Memory: 4849664
+[12/10/2021-12:16:00] [V] [TRT] Using cublas as a tactic source
+[12/10/2021-12:16:00] [I] [TRT] [MemUsageChange] Init cuBLAS/cuBLASLt: CPU +0, GPU +0, now: CPU 922, GPU 3876 (MiB)
+[12/10/2021-12:16:00] [V] [TRT] Using cuDNN as a tactic source
+[12/10/2021-12:16:00] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +0, GPU +0, now: CPU 922, GPU 3876 (MiB)
+[12/10/2021-12:16:00] [V] [TRT] Engine generation completed in 52.081 seconds.
+[12/10/2021-12:16:00] [V] [TRT] Deleting timing cache: 48 entries, 5 hits
+[12/10/2021-12:16:00] [V] [TRT] Engine Layer Information:
+Layer(CaskConvolution): /net/enc.0/Conv + /net/Relu, Tactic: -1343271414618805657, patch[Float(1,13,128,128)] -> /net/Relu_output_0[Float(1,16,128,128)]
+Layer(TiledPooling): /net/pool/MaxPool, Tactic: 6488321, /net/Relu_output_0[Float(1,16,128,128)] -> /net/pool/MaxPool_output_0[Float(1,16,64,64)]
+Layer(CaskConvolution): /net/enc.1/Conv + /net/Relu_1, Tactic: -1343271414618805657, /net/pool/MaxPool_output_0[Float(1,16,64,64)] -> /net/Relu_1_output_0[Float(1,32,64,64)]
+Layer(TiledPooling): /net/pool_1/MaxPool, Tactic: 6488321, /net/Relu_1_output_0[Float(1,32,64,64)] -> /net/pool_1/MaxPool_output_0[Float(1,32,32,32)]
+Layer(CaskConvolution): /net/bottom/Conv + /net/Relu_2, Tactic: -1343271414618805657, /net/pool_1/MaxPool_output_0[Float(1,32,32,32)] -> /net/Relu_2_output_0[Float(1,32,32,32)]
+Layer(GemmDeconvolution): /net/up.1/ConvTranspose + /net/Relu_3, Tactic: 0, /net/Relu_2_output_0[Float(1,32,32,32)] -> /net/Relu_3_output_0[Float(1,32,64,64)]
+Layer(Reformat): /net/Relu_3_output_0 copy, Tactic: 0, /net/Relu_3_output_0[Float(1,32,64,64)] -> /net/Concat_output_0[Float(1,32,64,64)]
+Layer(Reformat): /net/Relu_1_output_0 copy, Tactic: 0, /net/Relu_1_output_0[Float(1,32,64,64)] -> /net/Concat_output_0[Float(1,32,64,64)]
+Layer(CaskConvolution): /net/dec.1/Conv + /net/Relu_4, Tactic: -1343271414618805657, /net/Concat_output_0[Float(1,64,64,64)] -> /net/Relu_4_output_0[Float(1,16,64,64)]
+Layer(GemmDeconvolution): /net/up.0/ConvTranspose + /net/Relu_5, Tactic: 0, /net/Relu_4_output_0[Float(1,16,64,64)] -> /net/Relu_5_output_0[Float(1,16,128,128)]
+Layer(Reformat): /net/Relu_5_output_0 copy, Tactic: 0, /net/Relu_5_output_0[Float(1,16,128,128)] -> /net/Concat_1_output_0[Float(1,16,128,128)]
+Layer(Reformat): /net/Relu_output_0 copy, Tactic: 0, /net/Relu_output_0[Float(1,16,128,128)] -> /net/Concat_1_output_0[Float(1,16,128,128)]
+Layer(CaskConvolution): /net/dec.0/Conv + /net/Relu_6, Tactic: -1343271414618805657, /net/Concat_1_output_0[Float(1,32,128,128)] -> /net/Relu_6_output_0[Float(1,16,128,128)]
+Layer(CudnnConvolution): /net/out/Conv, Tactic: 1, /net/Relu_6_output_0[Float(1,16,128,128)] -> /net/out/Conv_output_0[Float(1,1,128,128)]
+Layer(PointWiseV2): PWN(/Sigmoid), Tactic: 8, /net/out/Conv_output_0[Float(1,1,128,128)] -> prob[Float(1,1,128,128)]
+Layer(CudnnPooling): /AveragePool, Tactic: -1, prob[Float(1,1,128,128)] -> /AveragePool_output_0[Float(1,1,5,5)]
+Layer(Reduce): /ReduceMax, Tactic: 1, /AveragePool_output_0[Float(1,1,5,5)] -> patch_score[Float(1)]
+[12/10/2021-12:16:00] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in building engine: CPU +0, GPU +4, now: CPU 0, GPU 4 (MiB)
+[12/10/2021-12:16:00] [I] [TRT] [MemUsageChange] Init CUDA: CPU +0, GPU +0, now: CPU 922, GPU 3876 (MiB)
+[12/10/2021-12:16:00] [I] [TRT] Loaded engine size: 0 MiB
+[12/10/2021-12:16:00] [V] [TRT] Using cublas as a tactic source
+[12/10/2021-12:16:00] [I] [TRT] [MemUsageChange] Init cuBLAS/cuBLASLt: CPU +0, GPU +0, now: CPU 922, GPU 3876 (MiB)
+[12/10/2021-12:16:00] [V] [TRT] Using cuDNN as a tactic source
+[12/10/2021-12:16:00] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +0, GPU +0, now: CPU 922, GPU 3876 (MiB)
+[12/10/2021-12:16:00] [V] [TRT] Deserialization required 10582 microseconds.
+[12/10/2021-12:16:00] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in engine deserialization: CPU +0, GPU +0, now: CPU 0, GPU 0 (MiB)
+[12/10/2021-12:16:00] [I] Engine built in 54.2753 sec.
+[12/10/2021-12:16:00] [V] [TRT] Using cublas as a tactic source
+[12/10/2021-12:16:00] [I] [TRT] [MemUsageChange] Init cuBLAS/cuBLASLt: CPU +0, GPU +0, now: CPU 892, GPU 3876 (MiB)
+[12/10/2021-12:16:00] [V] [TRT] Using cuDNN as a tactic source
+[12/10/2021-12:16:00] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +1, GPU +0, now: CPU 893, GPU 3876 (MiB)
+[12/10/2021-12:16:00] [V] [TRT] Total per-runner device persistent memory is 448000
+[12/10/2021-12:16:00] [V] [TRT] Total per-runner host persistent memory is 2896
+[12/10/2021-12:16:00] [V] [TRT] Allocated activation device memory of size 4849664
+[12/10/2021-12:16:00] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +5, now: CPU 0, GPU 5 (MiB)
+[12/10/2021-12:16:00] [I] Using random values for input patch
+[12/10/2021-12:16:00] [I] Created input binding for patch with dimensions 1x13x128x128
+[12/10/2021-12:16:00] [I] Using random values for output prob
+[12/10/2021-12:16:00] [I] Created output binding for prob with dimensions 1x1x128x128
+[12/10/2021-12:16:00] [I] Using random values for output patch_score
+[12/10/2021-12:16:00] [I] Created output binding for patch_score with dimensions 1
+[12/10/2021-12:16:00] [I] Starting inference
+[12/10/2021-12:16:32] [I] Warmup completed 402 queries over 2000 ms
+[12/10/2021-12:16:32] [I] Timing trace has 6401 queries over 30.0086 s
+[12/10/2021-12:16:32] [I] 
+[12/10/2021-12:16:32] [I] === Trace details ===
+[12/10/2021-12:16:32] [I] Trace averages of 100 runs:
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58318 ms - Host latency: 4.67458 ms (end to end 4.68453 ms, enqueue 1.86791 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58404 ms - Host latency: 4.67549 ms (end to end 4.68546 ms, enqueue 1.75973 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58312 ms - Host latency: 4.67451 ms (end to end 4.68459 ms, enqueue 1.88979 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58859 ms - Host latency: 4.67995 ms (end to end 4.68974 ms, enqueue 1.7483 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.57975 ms - Host latency: 4.67103 ms (end to end 4.6809 ms, enqueue 2.0422 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.5916 ms - Host latency: 4.68309 ms (end to end 4.69296 ms, enqueue 1.57579 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58409 ms - Host latency: 4.67532 ms (end to end 4.68522 ms, enqueue 1.94153 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.57845 ms - Host latency: 4.66979 ms (end to end 4.67964 ms, enqueue 2.02331 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58975 ms - Host latency: 4.68118 ms (end to end 4.69096 ms, enqueue 1.70335 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.59384 ms - Host latency: 4.6854 ms (end to end 4.69526 ms, enqueue 1.48638 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58166 ms - Host latency: 4.67309 ms (end to end 4.68286 ms, enqueue 1.93774 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58975 ms - Host latency: 4.68111 ms (end to end 4.69103 ms, enqueue 1.59101 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58052 ms - Host latency: 4.67208 ms (end to end 4.68194 ms, enqueue 1.97049 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58123 ms - Host latency: 4.67262 ms (end to end 4.68243 ms, enqueue 1.97889 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.59163 ms - Host latency: 4.68306 ms (end to end 4.69292 ms, enqueue 1.57552 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58831 ms - Host latency: 4.67966 ms (end to end 4.68953 ms, enqueue 1.72015 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58538 ms - Host latency: 4.67674 ms (end to end 4.68671 ms, enqueue 1.87339 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58544 ms - Host latency: 4.67721 ms (end to end 4.68703 ms, enqueue 1.98602 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.59122 ms - Host latency: 4.68259 ms (end to end 4.69245 ms, enqueue 1.62791 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58755 ms - Host latency: 4.67885 ms (end to end 4.68871 ms, enqueue 1.80204 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.5878 ms - Host latency: 4.67962 ms (end to end 4.68944 ms, enqueue 1.75807 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58492 ms - Host latency: 4.67655 ms (end to end 4.68644 ms, enqueue 1.94621 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58564 ms - Host latency: 4.67704 ms (end to end 4.68695 ms, enqueue 1.7932 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58813 ms - Host latency: 4.67958 ms (end to end 4.68945 ms, enqueue 1.79915 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58471 ms - Host latency: 4.67609 ms (end to end 4.68604 ms, enqueue 1.84303 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58777 ms - Host latency: 4.6792 ms (end to end 4.68896 ms, enqueue 1.75676 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58727 ms - Host latency: 4.67873 ms (end to end 4.68856 ms, enqueue 1.76381 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.59307 ms - Host latency: 4.68448 ms (end to end 4.69425 ms, enqueue 1.57655 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58132 ms - Host latency: 4.67273 ms (end to end 4.68257 ms, enqueue 2.02407 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58681 ms - Host latency: 4.67834 ms (end to end 4.68816 ms, enqueue 1.83651 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.59022 ms - Host latency: 4.68171 ms (end to end 4.69154 ms, enqueue 1.7165 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58961 ms - Host latency: 4.68092 ms (end to end 4.69088 ms, enqueue 1.72457 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.59053 ms - Host latency: 4.68199 ms (end to end 4.6918 ms, enqueue 1.69977 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58971 ms - Host latency: 4.68141 ms (end to end 4.691 ms, enqueue 1.77924 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58734 ms - Host latency: 4.67895 ms (end to end 4.68875 ms, enqueue 1.75559 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58668 ms - Host latency: 4.67785 ms (end to end 4.68777 ms, enqueue 1.7352 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58146 ms - Host latency: 4.67277 ms (end to end 4.6826 ms, enqueue 1.96723 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.57816 ms - Host latency: 4.66979 ms (end to end 4.67959 ms, enqueue 2.13002 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58988 ms - Host latency: 4.68125 ms (end to end 4.69107 ms, enqueue 1.6957 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.57822 ms - Host latency: 4.66955 ms (end to end 4.67957 ms, enqueue 2.19461 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.59268 ms - Host latency: 4.68432 ms (end to end 4.69404 ms, enqueue 1.55496 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58783 ms - Host latency: 4.67926 ms (end to end 4.68914 ms, enqueue 1.7774 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58754 ms - Host latency: 4.6793 ms (end to end 4.68914 ms, enqueue 1.74232 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58797 ms - Host latency: 4.67934 ms (end to end 4.68912 ms, enqueue 1.67449 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58018 ms - Host latency: 4.67182 ms (end to end 4.68158 ms, enqueue 2.01977 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58236 ms - Host latency: 4.67377 ms (end to end 4.68363 ms, enqueue 1.91443 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.59135 ms - Host latency: 4.68281 ms (end to end 4.69248 ms, enqueue 1.57059 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58217 ms - Host latency: 4.67354 ms (end to end 4.68344 ms, enqueue 1.96957 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.59164 ms - Host latency: 4.68295 ms (end to end 4.69285 ms, enqueue 1.5327 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.57867 ms - Host latency: 4.67021 ms (end to end 4.68002 ms, enqueue 2.05557 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58645 ms - Host latency: 4.67791 ms (end to end 4.68775 ms, enqueue 1.71914 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.59039 ms - Host latency: 4.68186 ms (end to end 4.6916 ms, enqueue 1.68877 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.59344 ms - Host latency: 4.68488 ms (end to end 4.69479 ms, enqueue 1.56963 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58342 ms - Host latency: 4.67473 ms (end to end 4.68449 ms, enqueue 1.87762 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58158 ms - Host latency: 4.67291 ms (end to end 4.68281 ms, enqueue 1.98254 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.57311 ms - Host latency: 4.6643 ms (end to end 4.67439 ms, enqueue 2.35145 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58756 ms - Host latency: 4.67883 ms (end to end 4.68896 ms, enqueue 1.78951 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58766 ms - Host latency: 4.67875 ms (end to end 4.68867 ms, enqueue 1.76205 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58146 ms - Host latency: 4.67312 ms (end to end 4.68295 ms, enqueue 2.08633 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58594 ms - Host latency: 4.67721 ms (end to end 4.68715 ms, enqueue 1.92387 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.59387 ms - Host latency: 4.6852 ms (end to end 4.69518 ms, enqueue 1.61633 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58869 ms - Host latency: 4.68014 ms (end to end 4.68988 ms, enqueue 1.79613 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.58525 ms - Host latency: 4.67662 ms (end to end 4.68646 ms, enqueue 1.87527 ms)
+[12/10/2021-12:16:32] [I] Average on 100 runs - GPU latency: 4.589 ms - Host latency: 4.68012 ms (end to end 4.69016 ms, enqueue 1.73836 ms)
+[12/10/2021-12:16:32] [I] 
+[12/10/2021-12:16:32] [I] === Performance summary ===
+[12/10/2021-12:16:32] [I] Throughput: 213.305 qps
+[12/10/2021-12:16:32] [I] Latency: min = 4.62109 ms, max = 4.76074 ms, mean = 4.67765 ms, median = 4.677 ms, percentile(99%) = 4.7207 ms
+[12/10/2021-12:16:32] [I] End-to-End Host Latency: min = 4.62305 ms, max = 4.77246 ms, mean = 4.68752 ms, median = 4.68726 ms, percentile(99%) = 4.73047 ms
+[12/10/2021-12:16:32] [I] Enqueue Time: min = 0.743164 ms, max = 4.03711 ms, mean = 1.81553 ms, median = 1.67188 ms, percentile(99%) = 3.45117 ms
+[12/10/2021-12:16:32] [I] H2D Latency: min = 0.0800781 ms, max = 0.0878906 ms, mean = 0.082376 ms, median = 0.0820312 ms, percentile(99%) = 0.0849609 ms
+[12/10/2021-12:16:32] [I] GPU Compute Time: min = 4.5293 ms, max = 4.66699 ms, mean = 4.58624 ms, median = 4.58594 ms, percentile(99%) = 4.62891 ms
+[12/10/2021-12:16:32] [I] D2H Latency: min = 0.0078125 ms, max = 0.00976562 ms, mean = 0.00904876 ms, median = 0.00927734 ms, percentile(99%) = 0.00976562 ms
+[12/10/2021-12:16:32] [I] Total Host Walltime: 30.0086 s
+[12/10/2021-12:16:32] [I] Total GPU Compute Time: 29.3565 s
+[12/10/2021-12:16:32] [I] Explanations of the performance metrics are printed in the verbose logs.
+[12/10/2021-12:16:32] [V] 
+[12/10/2021-12:16:32] [V] === Explanations of the performance metrics ===
+[12/10/2021-12:16:32] [V] Total Host Walltime: the host walltime from when the first query (after warmups) is enqueued to when the last query is completed.
+[12/10/2021-12:16:32] [V] GPU Compute Time: the GPU latency to execute the kernels for a query.
+[12/10/2021-12:16:32] [V] Total GPU Compute Time: the summation of the GPU Compute Time of all the queries. If this is significantly shorter than Total Host Walltime, the GPU may be under-utilized because of host-side overheads or data transfers.
+[12/10/2021-12:16:32] [V] Throughput: the observed throughput computed by dividing the number of queries by the Total Host Walltime. If this is significantly lower than the reciprocal of GPU Compute Time, the GPU may be under-utilized because of host-side overheads or data transfers.
+[12/10/2021-12:16:32] [V] Enqueue Time: the host latency to enqueue a query. If this is longer than GPU Compute Time, the GPU may be under-utilized.
+[12/10/2021-12:16:32] [V] H2D Latency: the latency for host-to-device data transfers for input tensors of a single query.
+[12/10/2021-12:16:32] [V] D2H Latency: the latency for device-to-host data transfers for output tensors of a single query.
+[12/10/2021-12:16:32] [V] Latency: the summation of H2D Latency, GPU Compute Time, and D2H Latency. This is the latency to infer a single query.
+[12/10/2021-12:16:32] [V] End-to-End Host Latency: the duration from when the H2D of a query is called to when the D2H of the same query is completed, which includes the latency to wait for the completion of the previous query. This is the latency of a query if multiple queries are enqueued consecutively.
+[12/10/2021-12:16:32] [I] 
+&&&& PASSED TensorRT.trtexec [TensorRT v8201] # /usr/src/tensorrt/bin/trtexec --onnx=artifacts/cloudscout_best_d2_s1/model.onnx --saveEngine=artifacts/cloudscout_best_d2_s1/engine.fp32.trt --workspace=1024 --warmUp=2000 --duration=30 --avgRuns=100 --verbose

@@ -1,0 +1,10 @@
+seed 0: val_f1 0.5324  val_f1_r1 0.7883  val_ap 0.4747  thr 0.9779  epochs 18
+seed 1: val_f1 0.5010  val_f1_r1 0.7688  val_ap 0.4650  thr 0.9880  epochs 13
+seed 2: val_f1 0.5463  val_f1_r1 0.7842  val_ap 0.5063  thr 0.9749  epochs 13
+seed 3: val_f1 0.5078  val_f1_r1 0.7756  val_ap 0.4668  thr 0.9792  epochs 15
+---
+val_f1: 0.521867
+val_f1_r1: 0.779227
+val_ap: 0.478179
+val_f1_seeds: 0.5324 0.5010 0.5463 0.5078
+total_seconds: 175.7

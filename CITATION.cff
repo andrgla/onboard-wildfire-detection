@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the thesis."
+title: "Onboard wildfire detection versus raw downlink: code, results and weights"
+authors:
+  - family-names: Gladhaug
+    given-names: Andrea
+    affiliation: "Norwegian University of Science and Technology (NTNU)"
+type: software
+license: MIT
+repository-code: "https://github.com/andrgla/onboard-wildfire-detection"
+version: v1.0-thesis
+date-released: 2026-12-18

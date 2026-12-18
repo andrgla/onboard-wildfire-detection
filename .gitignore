@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Generated data and weights (weights: see the v1.0-thesis release)
+*.npz
+*.npy
+*.pt
+model/data/
+model/edge/artifacts/
+*.trt

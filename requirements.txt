@@ -1,0 +1,15 @@
+# Figures, scoring and link simulation: tested with Python 3.14 on macOS.
+# Training ran on Python 3.10 with torch 2.11 (CUDA 12.8); use the torch build that matches your GPU.
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pillow==12.3.0
+torch>=2.11
+skyfield==1.55
+sgp4==2.27
+itur==0.4.0
+
+# Only for some server scripts:
+#   geomloss                    Sinkhorn loss (server/cloudscout.py with LOSS=pixel_wass)
+#   onnx onnxruntime onnxsim    edge/export_onnx.py
